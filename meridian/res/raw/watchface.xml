@@ -328,13 +328,13 @@
                     </Arc>
                     <Arc centerX="58" centerY="58" width="103" height="103" startAngle="0" endAngle="0">
                         <Stroke color="[CONFIGURATION.palette.1]" thickness="11" cap="BUTT" />
-                        <Transform target="endAngle" value="360 * clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / max(0.001, [COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]), 0, 1)" />
+                        <Transform target="endAngle" value="[COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN] ? 360 * ([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) : 0" />
                     </Arc>
                 </PartDraw>
                 <PartText x="8" y="32" width="100" height="52">
                     <Text align="CENTER" ellipsis="TRUE">
                         <Font family="google_sans" size="26" color="[CONFIGURATION.palette.0]" weight="BOLD">
-                            <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" /></Template>
+                            <Template>%s<Parameter expression="([COMPLICATION.RANGED_VALUE_MIN] == 0 &amp;&amp; [COMPLICATION.RANGED_VALUE_MAX] == 100 &amp;&amp; ([COMPLICATION.TEXT] == &quot;&quot; || [COMPLICATION.TEXT] == numberFormat(&quot;0&quot;,[COMPLICATION.RANGED_VALUE_VALUE]))) ? numberFormat(&quot;0'%'&quot;,[COMPLICATION.RANGED_VALUE_VALUE]) : ([COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;,[COMPLICATION.RANGED_VALUE_VALUE]))" /></Template>
                         </Font>
                     </Text>
                 </PartText>
@@ -346,7 +346,7 @@
                     </Arc>
                     <Arc centerX="58" centerY="58" width="103" height="103" startAngle="0" endAngle="0">
                         <Stroke color="[CONFIGURATION.palette.1]" thickness="11" cap="BUTT" />
-                        <Transform target="endAngle" value="360 * clamp([COMPLICATION.GOAL_PROGRESS_VALUE] / max(0.001, [COMPLICATION.GOAL_PROGRESS_TARGET_VALUE]), 0, 1)" />
+                        <Transform target="endAngle" value="[COMPLICATION.GOAL_PROGRESS_TARGET_VALUE] &gt; 0 ? ([COMPLICATION.GOAL_PROGRESS_VALUE] &gt;= [COMPLICATION.GOAL_PROGRESS_TARGET_VALUE] ? 360 : 360 * [COMPLICATION.GOAL_PROGRESS_VALUE] / [COMPLICATION.GOAL_PROGRESS_TARGET_VALUE]) : 0" />
                     </Arc>
                 </PartDraw>
                 <PartText x="8" y="32" width="100" height="52">
@@ -379,7 +379,7 @@
             </Complication>
         </ComplicationSlot>
         <ComplicationSlot slotId="3" displayName="slot_right" isCustomizable="TRUE" supportedTypes="RANGED_VALUE GOAL_PROGRESS SHORT_TEXT MONOCHROMATIC_IMAGE SMALL_IMAGE EMPTY" x="260" y="154" width="116" height="116">
-            <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="GOAL_PROGRESS" />
+            <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="SHORT_TEXT" />
             <BoundingOval x="0" y="0" width="116" height="116" />
             <Complication type="EMPTY" />
             <Complication type="SHORT_TEXT">
@@ -403,13 +403,13 @@
                     </Arc>
                     <Arc centerX="58" centerY="58" width="103" height="103" startAngle="0" endAngle="0">
                         <Stroke color="[CONFIGURATION.palette.1]" thickness="11" cap="BUTT" />
-                        <Transform target="endAngle" value="360 * clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / max(0.001, [COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]), 0, 1)" />
+                        <Transform target="endAngle" value="[COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN] ? 360 * ([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) : 0" />
                     </Arc>
                 </PartDraw>
                 <PartText x="8" y="32" width="100" height="52">
                     <Text align="CENTER" ellipsis="TRUE">
                         <Font family="google_sans" size="26" color="[CONFIGURATION.palette.0]" weight="BOLD">
-                            <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" /></Template>
+                            <Template>%s<Parameter expression="([COMPLICATION.RANGED_VALUE_MIN] == 0 &amp;&amp; [COMPLICATION.RANGED_VALUE_MAX] == 100 &amp;&amp; ([COMPLICATION.TEXT] == &quot;&quot; || [COMPLICATION.TEXT] == numberFormat(&quot;0&quot;,[COMPLICATION.RANGED_VALUE_VALUE]))) ? numberFormat(&quot;0'%'&quot;,[COMPLICATION.RANGED_VALUE_VALUE]) : ([COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;,[COMPLICATION.RANGED_VALUE_VALUE]))" /></Template>
                         </Font>
                     </Text>
                 </PartText>
@@ -421,7 +421,7 @@
                     </Arc>
                     <Arc centerX="58" centerY="58" width="103" height="103" startAngle="0" endAngle="0">
                         <Stroke color="[CONFIGURATION.palette.1]" thickness="11" cap="BUTT" />
-                        <Transform target="endAngle" value="360 * clamp([COMPLICATION.GOAL_PROGRESS_VALUE] / max(0.001, [COMPLICATION.GOAL_PROGRESS_TARGET_VALUE]), 0, 1)" />
+                        <Transform target="endAngle" value="[COMPLICATION.GOAL_PROGRESS_TARGET_VALUE] &gt; 0 ? ([COMPLICATION.GOAL_PROGRESS_VALUE] &gt;= [COMPLICATION.GOAL_PROGRESS_TARGET_VALUE] ? 360 : 360 * [COMPLICATION.GOAL_PROGRESS_VALUE] / [COMPLICATION.GOAL_PROGRESS_TARGET_VALUE]) : 0" />
                     </Arc>
                 </PartDraw>
                 <PartText x="8" y="32" width="100" height="52">
