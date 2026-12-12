@@ -4,13 +4,15 @@ A round hybrid face for Wear OS 5 and newer. Fine minute marks frame two circula
 
 ![Meridian watch face](res/drawable-nodpi/preview.png)
 
-Install [Meridian 1.0](Meridian-1.0.apk) on the watch with `adb install -r Meridian-1.0.apk`, then select Meridian in the watch face picker. Touch and hold the face and tap the edit button to change its colours or choose a data source for each slot.
+Install [Meridian 1.1](Meridian-1.1.apk) on the watch with `adb install -r Meridian-1.1.apk`, then select Meridian in the watch face picker. Touch and hold the face and tap the edit button to change its colours or choose a data source for each slot.
 
 | Slot | Default source | Supported displays |
 | --- | --- | --- |
 | Top | Day and date | Short text, monochrome icon, small image |
 | Left dial | Watch battery | Range, goal progress, short text, monochrome icon, small image |
 | Right dial | Steps | Range, goal progress, short text, monochrome icon, small image |
+
+The Hand style picker offers Baton, Needle, Pencil, Sword, Dauphine, Syringe, Leaf, Lance, Skeleton, Arrow, Spade and Obelisk. The separate Seconds hand switch also changes the centre cap to a smaller neutral pin when seconds are hidden.
 
 Each slot can also be cleared. The provider supplies its own values and tap action. The rings fill clockwise when a provider supplies progress.
 

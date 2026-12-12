@@ -69,4 +69,18 @@
     <string name="colour_tourmaline">Tourmaline</string>
     <string name="colour_peacock">Peacock</string>
     <string name="colour_mariner">Mariner</string>
+    <string name="hand_style">Hand style</string>
+    <string name="second_hand">Seconds hand</string>
+    <string name="hands_baton">Baton</string>
+    <string name="hands_needle">Needle</string>
+    <string name="hands_pencil">Pencil</string>
+    <string name="hands_sword">Sword</string>
+    <string name="hands_dauphine">Dauphine</string>
+    <string name="hands_syringe">Syringe</string>
+    <string name="hands_leaf">Leaf</string>
+    <string name="hands_lance">Lance</string>
+    <string name="hands_skeleton">Skeleton</string>
+    <string name="hands_arrow">Arrow</string>
+    <string name="hands_spade">Spade</string>
+    <string name="hands_obelisk">Obelisk</string>
 </resources>
