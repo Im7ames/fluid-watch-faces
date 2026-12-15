@@ -4,9 +4,9 @@ A scalloped hybrid face for Wear OS 5 and newer. The stacked time follows the wa
 
 ![Petal watch face](res/drawable-nodpi/preview.png)
 
-Install [Petal 1.2](Petal-1.2.apk) on the watch with `adb install -r Petal-1.2.apk`. Select Petal, then touch and hold the dial and tap Edit.
+Install [Petal 1.3](Petal-1.3.apk) on the watch with `adb install -r Petal-1.3.apk`. Select Petal, then touch and hold the dial and tap Edit.
 
-Version 1.2 uses pure black in active and always-on modes. A thin outline traces the selected dial shape. The hands meet at a small black centre dot. The update keeps the existing palette and style settings.
+Version 1.3 enlarges the active time, extends the hands and moves the markers and side readouts closer to the edge. Both modes use pure black. A thin outline traces the selected dial shape. The hands meet at a small black centre dot. The update keeps the existing palette and style settings.
 
 | Setting | Options |
 | --- | --- |

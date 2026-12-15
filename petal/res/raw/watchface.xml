@@ -135,40 +135,40 @@
                 <ListOption id="dots">
                     <Group name="Layer4" x="0" y="0" width="424" height="424">
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="208" y="29" width="8" height="8">
+                            <Ellipse x="208" y="20" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="298" y="53" width="8" height="8">
+                            <Ellipse x="302" y="45" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="363" y="118" width="8" height="8">
+                            <Ellipse x="371" y="114" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="387" y="208" width="8" height="8">
+                            <Ellipse x="396" y="208" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="363" y="298" width="8" height="8">
+                            <Ellipse x="371" y="302" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="298" y="363" width="8" height="8">
+                            <Ellipse x="302" y="371" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="208" y="387" width="8" height="8">
+                            <Ellipse x="208" y="396" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="118" y="363" width="8" height="8">
+                            <Ellipse x="114" y="371" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="53" y="298" width="8" height="8">
+                            <Ellipse x="45" y="302" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="29" y="208" width="8" height="8">
+                            <Ellipse x="20" y="208" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="53" y="118" width="8" height="8">
+                            <Ellipse x="45" y="114" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="118" y="53" width="8" height="8">
+                            <Ellipse x="114" y="45" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
                         </PartDraw>
@@ -176,62 +176,62 @@
                 </ListOption>
                 <ListOption id="numbers">
                     <Group name="Layer5" x="0" y="0" width="424" height="424">
-                        <PartText x="195" y="22" width="34" height="28" alpha="255">
+                        <PartText x="195" y="14" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">12</Font>
                             </Text>
                         </PartText>
-                        <PartText x="283" y="45" width="34" height="28" alpha="255">
+                        <PartText x="287" y="38" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">1</Font>
                             </Text>
                         </PartText>
-                        <PartText x="347" y="110" width="34" height="28" alpha="255">
+                        <PartText x="354" y="106" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">2</Font>
                             </Text>
                         </PartText>
-                        <PartText x="371" y="198" width="34" height="28" alpha="255">
+                        <PartText x="379" y="198" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">3</Font>
                             </Text>
                         </PartText>
-                        <PartText x="347" y="286" width="34" height="28" alpha="255">
+                        <PartText x="354" y="290" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">4</Font>
                             </Text>
                         </PartText>
-                        <PartText x="283" y="350" width="34" height="28" alpha="255">
+                        <PartText x="287" y="357" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">5</Font>
                             </Text>
                         </PartText>
-                        <PartText x="195" y="374" width="34" height="28" alpha="255">
+                        <PartText x="195" y="382" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">6</Font>
                             </Text>
                         </PartText>
-                        <PartText x="107" y="350" width="34" height="28" alpha="255">
+                        <PartText x="103" y="357" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">7</Font>
                             </Text>
                         </PartText>
-                        <PartText x="42" y="286" width="34" height="28" alpha="255">
+                        <PartText x="35" y="290" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">8</Font>
                             </Text>
                         </PartText>
-                        <PartText x="19" y="198" width="34" height="28" alpha="255">
+                        <PartText x="11" y="198" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">9</Font>
                             </Text>
                         </PartText>
-                        <PartText x="42" y="110" width="34" height="28" alpha="255">
+                        <PartText x="35" y="106" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">10</Font>
                             </Text>
                         </PartText>
-                        <PartText x="107" y="45" width="34" height="28" alpha="255">
+                        <PartText x="103" y="38" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">11</Font>
                             </Text>
@@ -241,40 +241,40 @@
                 <ListOption id="lines">
                     <Group name="Layer6" x="0" y="0" width="424" height="424">
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Line startX="212.0" startY="40.0" endX="212.0" endY="26.0">
+                            <Line startX="212.0" startY="36.0" endX="212.0" endY="20.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="298.0" startY="63.04" endX="305.0" endY="50.92">
+                            <Line startX="300.0" startY="59.58" endX="308.0" endY="45.72">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="360.96" startY="126.0" endX="373.08" endY="119.0">
+                            <Line startX="364.42" startY="124.0" endX="378.28" endY="116.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="384.0" startY="212.0" endX="398.0" endY="212.0">
+                            <Line startX="388.0" startY="212.0" endX="404.0" endY="212.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="360.96" startY="298.0" endX="373.08" endY="305.0">
+                            <Line startX="364.42" startY="300.0" endX="378.28" endY="308.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="298.0" startY="360.96" endX="305.0" endY="373.08">
+                            <Line startX="300.0" startY="364.42" endX="308.0" endY="378.28">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="212.0" startY="384.0" endX="212.0" endY="398.0">
+                            <Line startX="212.0" startY="388.0" endX="212.0" endY="404.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="126.0" startY="360.96" endX="119.0" endY="373.08">
+                            <Line startX="124.0" startY="364.42" endX="116.0" endY="378.28">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="63.04" startY="298.0" endX="50.92" endY="305.0">
+                            <Line startX="59.58" startY="300.0" endX="45.72" endY="308.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="40.0" startY="212.0" endX="26.0" endY="212.0">
+                            <Line startX="36.0" startY="212.0" endX="20.0" endY="212.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="63.04" startY="126.0" endX="50.92" endY="119.0">
+                            <Line startX="59.58" startY="124.0" endX="45.72" endY="116.0">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
-                            <Line startX="126.0" startY="63.04" endX="119.0" endY="50.92">
+                            <Line startX="124.0" startY="59.58" endX="116.0" endY="45.72">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
                             </Line>
                         </PartDraw>
@@ -283,47 +283,47 @@
                 <ListOption id="quarters">
                     <Group name="Layer7" x="0" y="0" width="424" height="424">
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="298" y="53" width="8" height="8">
+                            <Ellipse x="302" y="45" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="363" y="118" width="8" height="8">
+                            <Ellipse x="371" y="114" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="363" y="298" width="8" height="8">
+                            <Ellipse x="371" y="302" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="298" y="363" width="8" height="8">
+                            <Ellipse x="302" y="371" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="118" y="363" width="8" height="8">
+                            <Ellipse x="114" y="371" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="53" y="298" width="8" height="8">
+                            <Ellipse x="45" y="302" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="53" y="118" width="8" height="8">
+                            <Ellipse x="45" y="114" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
-                            <Ellipse x="118" y="53" width="8" height="8">
+                            <Ellipse x="114" y="45" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.4]"/>
                             </Ellipse>
                         </PartDraw>
-                        <PartText x="195" y="22" width="34" height="28" alpha="255">
+                        <PartText x="195" y="14" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">12</Font>
                             </Text>
                         </PartText>
-                        <PartText x="371" y="198" width="34" height="28" alpha="255">
+                        <PartText x="379" y="198" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">3</Font>
                             </Text>
                         </PartText>
-                        <PartText x="195" y="374" width="34" height="28" alpha="255">
+                        <PartText x="195" y="382" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">6</Font>
                             </Text>
                         </PartText>
-                        <PartText x="19" y="198" width="34" height="28" alpha="255">
+                        <PartText x="11" y="198" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">9</Font>
                             </Text>
@@ -333,207 +333,207 @@
                 <ListOption id="full">
                     <Group name="Layer8" x="0" y="0" width="424" height="424">
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Line startX="230.92" startY="31.99" endX="231.44" endY="27.02">
+                            <Line startX="231.44" startY="27.02" endX="232.07" endY="21.05">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="249.63" startY="34.96" endX="250.67" endY="30.06">
+                            <Line startX="250.67" startY="30.06" endX="251.92" endY="24.2">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="267.93" startY="39.86" endX="269.48" endY="35.1">
+                            <Line startX="269.48" startY="35.1" endX="271.33" endY="29.4">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="285.62" startY="46.65" endX="287.65" endY="42.08">
+                            <Line startX="287.65" startY="42.08" endX="290.09" endY="36.6">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="318.39" startY="65.57" endX="321.33" endY="61.52">
+                            <Line startX="321.33" startY="61.52" endX="324.85" endY="56.67">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="333.11" startY="77.49" endX="336.46" endY="73.78">
+                            <Line startX="336.46" startY="73.78" endX="340.47" endY="69.32">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="346.51" startY="90.89" endX="350.22" endY="87.54">
+                            <Line startX="350.22" startY="87.54" endX="354.68" endY="83.53">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="358.43" startY="105.61" endX="362.48" endY="102.67">
+                            <Line startX="362.48" startY="102.67" endX="367.33" endY="99.15">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="377.35" startY="138.38" endX="381.92" endY="136.35">
+                            <Line startX="381.92" startY="136.35" endX="387.4" endY="133.91">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="384.14" startY="156.07" endX="388.9" endY="154.52">
+                            <Line startX="388.9" startY="154.52" endX="394.6" endY="152.67">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="389.04" startY="174.37" endX="393.94" endY="173.33">
+                            <Line startX="393.94" startY="173.33" endX="399.8" endY="172.08">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="392.01" startY="193.08" endX="396.98" endY="192.56">
+                            <Line startX="396.98" startY="192.56" endX="402.95" endY="191.93">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="392.01" startY="230.92" endX="396.98" endY="231.44">
+                            <Line startX="396.98" startY="231.44" endX="402.95" endY="232.07">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="389.04" startY="249.63" endX="393.94" endY="250.67">
+                            <Line startX="393.94" startY="250.67" endX="399.8" endY="251.92">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="384.14" startY="267.93" endX="388.9" endY="269.48">
+                            <Line startX="388.9" startY="269.48" endX="394.6" endY="271.33">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="377.35" startY="285.62" endX="381.92" endY="287.65">
+                            <Line startX="381.92" startY="287.65" endX="387.4" endY="290.09">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="358.43" startY="318.39" endX="362.48" endY="321.33">
+                            <Line startX="362.48" startY="321.33" endX="367.33" endY="324.85">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="346.51" startY="333.11" endX="350.22" endY="336.46">
+                            <Line startX="350.22" startY="336.46" endX="354.68" endY="340.47">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="333.11" startY="346.51" endX="336.46" endY="350.22">
+                            <Line startX="336.46" startY="350.22" endX="340.47" endY="354.68">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="318.39" startY="358.43" endX="321.33" endY="362.48">
+                            <Line startX="321.33" startY="362.48" endX="324.85" endY="367.33">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="285.62" startY="377.35" endX="287.65" endY="381.92">
+                            <Line startX="287.65" startY="381.92" endX="290.09" endY="387.4">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="267.93" startY="384.14" endX="269.48" endY="388.9">
+                            <Line startX="269.48" startY="388.9" endX="271.33" endY="394.6">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="249.63" startY="389.04" endX="250.67" endY="393.94">
+                            <Line startX="250.67" startY="393.94" endX="251.92" endY="399.8">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="230.92" startY="392.01" endX="231.44" endY="396.98">
+                            <Line startX="231.44" startY="396.98" endX="232.07" endY="402.95">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="193.08" startY="392.01" endX="192.56" endY="396.98">
+                            <Line startX="192.56" startY="396.98" endX="191.93" endY="402.95">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="174.37" startY="389.04" endX="173.33" endY="393.94">
+                            <Line startX="173.33" startY="393.94" endX="172.08" endY="399.8">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="156.07" startY="384.14" endX="154.52" endY="388.9">
+                            <Line startX="154.52" startY="388.9" endX="152.67" endY="394.6">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="138.38" startY="377.35" endX="136.35" endY="381.92">
+                            <Line startX="136.35" startY="381.92" endX="133.91" endY="387.4">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="105.61" startY="358.43" endX="102.67" endY="362.48">
+                            <Line startX="102.67" startY="362.48" endX="99.15" endY="367.33">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="90.89" startY="346.51" endX="87.54" endY="350.22">
+                            <Line startX="87.54" startY="350.22" endX="83.53" endY="354.68">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="77.49" startY="333.11" endX="73.78" endY="336.46">
+                            <Line startX="73.78" startY="336.46" endX="69.32" endY="340.47">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="65.57" startY="318.39" endX="61.52" endY="321.33">
+                            <Line startX="61.52" startY="321.33" endX="56.67" endY="324.85">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="46.65" startY="285.62" endX="42.08" endY="287.65">
+                            <Line startX="42.08" startY="287.65" endX="36.6" endY="290.09">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="39.86" startY="267.93" endX="35.1" endY="269.48">
+                            <Line startX="35.1" startY="269.48" endX="29.4" endY="271.33">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="34.96" startY="249.63" endX="30.06" endY="250.67">
+                            <Line startX="30.06" startY="250.67" endX="24.2" endY="251.92">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="31.99" startY="230.92" endX="27.02" endY="231.44">
+                            <Line startX="27.02" startY="231.44" endX="21.05" endY="232.07">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="31.99" startY="193.08" endX="27.02" endY="192.56">
+                            <Line startX="27.02" startY="192.56" endX="21.05" endY="191.93">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="34.96" startY="174.37" endX="30.06" endY="173.33">
+                            <Line startX="30.06" startY="173.33" endX="24.2" endY="172.08">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="39.86" startY="156.07" endX="35.1" endY="154.52">
+                            <Line startX="35.1" startY="154.52" endX="29.4" endY="152.67">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="46.65" startY="138.38" endX="42.08" endY="136.35">
+                            <Line startX="42.08" startY="136.35" endX="36.6" endY="133.91">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="65.57" startY="105.61" endX="61.52" endY="102.67">
+                            <Line startX="61.52" startY="102.67" endX="56.67" endY="99.15">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="77.49" startY="90.89" endX="73.78" endY="87.54">
+                            <Line startX="73.78" startY="87.54" endX="69.32" endY="83.53">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="90.89" startY="77.49" endX="87.54" endY="73.78">
+                            <Line startX="87.54" startY="73.78" endX="83.53" endY="69.32">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="105.61" startY="65.57" endX="102.67" endY="61.52">
+                            <Line startX="102.67" startY="61.52" endX="99.15" endY="56.67">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="138.38" startY="46.65" endX="136.35" endY="42.08">
+                            <Line startX="136.35" startY="42.08" endX="133.91" endY="36.6">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="156.07" startY="39.86" endX="154.52" endY="35.1">
+                            <Line startX="154.52" startY="35.1" endX="152.67" endY="29.4">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="174.37" startY="34.96" endX="173.33" endY="30.06">
+                            <Line startX="173.33" startY="30.06" endX="172.08" endY="24.2">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
-                            <Line startX="193.08" startY="31.99" endX="192.56" endY="27.02">
+                            <Line startX="192.56" startY="27.02" endX="191.93" endY="21.05">
                                 <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
                             </Line>
                         </PartDraw>
-                        <PartText x="195" y="25" width="34" height="28" alpha="255">
+                        <PartText x="195" y="16" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">12</Font>
                             </Text>
                         </PartText>
-                        <PartText x="281" y="48" width="34" height="28" alpha="255">
+                        <PartText x="286" y="40" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">1</Font>
                             </Text>
                         </PartText>
-                        <PartText x="344" y="111" width="34" height="28" alpha="255">
+                        <PartText x="352" y="107" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">2</Font>
                             </Text>
                         </PartText>
-                        <PartText x="368" y="198" width="34" height="28" alpha="255">
+                        <PartText x="377" y="198" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">3</Font>
                             </Text>
                         </PartText>
-                        <PartText x="344" y="284" width="34" height="28" alpha="255">
+                        <PartText x="352" y="289" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">4</Font>
                             </Text>
                         </PartText>
-                        <PartText x="281" y="347" width="34" height="28" alpha="255">
+                        <PartText x="286" y="355" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">5</Font>
                             </Text>
                         </PartText>
-                        <PartText x="195" y="371" width="34" height="28" alpha="255">
+                        <PartText x="195" y="380" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">6</Font>
                             </Text>
                         </PartText>
-                        <PartText x="108" y="347" width="34" height="28" alpha="255">
+                        <PartText x="104" y="355" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">7</Font>
                             </Text>
                         </PartText>
-                        <PartText x="45" y="284" width="34" height="28" alpha="255">
+                        <PartText x="37" y="289" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">8</Font>
                             </Text>
                         </PartText>
-                        <PartText x="22" y="198" width="34" height="28" alpha="255">
+                        <PartText x="13" y="198" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">9</Font>
                             </Text>
                         </PartText>
-                        <PartText x="45" y="111" width="34" height="28" alpha="255">
+                        <PartText x="37" y="107" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">10</Font>
                             </Text>
                         </PartText>
-                        <PartText x="108" y="48" width="34" height="28" alpha="255">
+                        <PartText x="104" y="40" width="34" height="28" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
                                 <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">11</Font>
                             </Text>
@@ -544,17 +544,17 @@
             <ListConfiguration id="typeface">
                 <ListOption id="google_sans">
                     <Group name="Layer9" x="0" y="0" width="424" height="424">
-                        <PartText x="111" y="80" width="202" height="146" alpha="146">
+                        <PartText x="97" y="38" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="118" color="[CONFIGURATION.palette.4]" weight="NORMAL">
+                                <Font family="google_sans" size="150" color="[CONFIGURATION.palette.4]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
                                     </Template>
                                 </Font>
                             </Text>
                         </PartText>
-                        <PartText x="111" y="198" width="202" height="146" alpha="146">
+                        <PartText x="97" y="202" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="118" color="[CONFIGURATION.palette.4]" weight="NORMAL">
+                                <Font family="google_sans" size="150" color="[CONFIGURATION.palette.4]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[MINUTE_Z]"/>
                                     </Template>
                                 </Font>
@@ -564,17 +564,17 @@
                 </ListOption>
                 <ListOption id="serif">
                     <Group name="Layer10" x="0" y="0" width="424" height="424">
-                        <PartText x="111" y="80" width="202" height="146" alpha="146">
+                        <PartText x="97" y="38" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="serif" size="110" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                <Font family="serif" size="139" color="[CONFIGURATION.palette.4]" weight="BOLD">
                                     <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
                                     </Template>
                                 </Font>
                             </Text>
                         </PartText>
-                        <PartText x="111" y="198" width="202" height="146" alpha="146">
+                        <PartText x="97" y="202" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="serif" size="110" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                <Font family="serif" size="139" color="[CONFIGURATION.palette.4]" weight="BOLD">
                                     <Template>%s<Parameter expression="[MINUTE_Z]"/>
                                     </Template>
                                 </Font>
@@ -584,17 +584,17 @@
                 </ListOption>
                 <ListOption id="monospace">
                     <Group name="Layer11" x="0" y="0" width="424" height="424">
-                        <PartText x="111" y="80" width="202" height="146" alpha="146">
+                        <PartText x="97" y="38" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="monospace" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                <Font family="monospace" size="150" color="[CONFIGURATION.palette.4]" weight="BOLD">
                                     <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
                                     </Template>
                                 </Font>
                             </Text>
                         </PartText>
-                        <PartText x="111" y="198" width="202" height="146" alpha="146">
+                        <PartText x="97" y="202" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="monospace" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                <Font family="monospace" size="150" color="[CONFIGURATION.palette.4]" weight="BOLD">
                                     <Template>%s<Parameter expression="[MINUTE_Z]"/>
                                     </Template>
                                 </Font>
@@ -604,17 +604,17 @@
                 </ListOption>
                 <ListOption id="sans-serif">
                     <Group name="Layer12" x="0" y="0" width="424" height="424">
-                        <PartText x="111" y="80" width="202" height="146" alpha="146">
+                        <PartText x="97" y="38" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                <Font family="sans-serif" size="150" color="[CONFIGURATION.palette.4]" weight="BOLD">
                                     <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
                                     </Template>
                                 </Font>
                             </Text>
                         </PartText>
-                        <PartText x="111" y="198" width="202" height="146" alpha="146">
+                        <PartText x="97" y="202" width="230" height="184" alpha="146">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                <Font family="sans-serif" size="150" color="[CONFIGURATION.palette.4]" weight="BOLD">
                                     <Template>%s<Parameter expression="[MINUTE_Z]"/>
                                     </Template>
                                 </Font>
@@ -626,17 +626,17 @@
             <BooleanConfiguration id="date">
                 <BooleanOption id="TRUE">
                     <Group name="Layer13" x="0" y="0" width="424" height="424">
-                        <PartText x="299" y="184" width="72" height="30" alpha="255">
+                        <PartText x="304" y="182" width="76" height="32" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="19" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                <Font family="google_sans" size="21" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[MONTH_S]"/>
                                     </Template>
                                 </Font>
                             </Text>
                         </PartText>
-                        <PartText x="303" y="208" width="64" height="36" alpha="255">
+                        <PartText x="307" y="208" width="70" height="38" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="27" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                <Font family="google_sans" size="29" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[DAY_Z]"/>
                                     </Template>
                                 </Font>
@@ -646,21 +646,21 @@
                 </BooleanOption>
             </BooleanConfiguration>
         </Group>
-        <ComplicationSlot slotId="1" displayName="left" isCustomizable="TRUE" supportedTypes="SHORT_TEXT EMPTY" x="52" y="174" width="94" height="76">
+        <ComplicationSlot slotId="1" displayName="left" isCustomizable="TRUE" supportedTypes="SHORT_TEXT EMPTY" x="43" y="174" width="82" height="76">
             <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT"/>
-            <BoundingBox x="0" y="0" width="94" height="76"/>
+            <BoundingBox x="0" y="0" width="82" height="76"/>
             <Complication type="EMPTY"/>
             <Complication type="SHORT_TEXT">
-                <Group name="Layer14" x="0" y="0" width="94" height="76">
+                <Group name="Layer14" x="0" y="0" width="82" height="76">
                     <Variant mode="AMBIENT" target="alpha" value="0"/>
                     <Condition>
                         <Expressions>
                             <Expression name="hasTitle">[COMPLICATION.TITLE] != ""</Expression>
                         </Expressions>
                         <Compare expression="hasTitle">
-                            <PartText x="0" y="11" width="94" height="28" alpha="255">
+                            <PartText x="0" y="9" width="82" height="30" alpha="255">
                                 <Text align="CENTER" ellipsis="TRUE">
-                                    <Font family="google_sans" size="17" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                    <Font family="google_sans" size="18" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                         <Template>%s<Parameter expression="[COMPLICATION.TITLE]"/>
                                         </Template>
                                     </Font>
@@ -668,14 +668,14 @@
                             </PartText>
                         </Compare>
                         <Default>
-                            <PartImage x="37" y="15" width="20" height="20" tintColor="[CONFIGURATION.palette.0]">
+                            <PartImage x="31" y="14" width="20" height="20" tintColor="[CONFIGURATION.palette.0]">
                                 <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
                             </PartImage>
                         </Default>
                     </Condition>
-                    <PartText x="0" y="35" width="94" height="34" alpha="255">
+                    <PartText x="0" y="35" width="82" height="36" alpha="255">
                         <Text align="CENTER" ellipsis="TRUE">
-                            <Font family="google_sans" size="23" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                            <Font family="google_sans" size="24" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                 <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/>
                                 </Template>
                             </Font>
@@ -690,14 +690,14 @@
                 <ListOption id="baton">
                     <Group name="Layer16" x="0" y="0" width="424" height="424">
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="201" y="110" width="22" height="113" pivotX="0.5" pivotY="0.9026549" tintColor="[CONFIGURATION.palette.0]"/>
-                            <MinuteHand resource="minute" x="207" y="46" width="10" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.4]"/>
+                            <HourHand resource="hour" x="201" y="102" width="22" height="121" pivotX="0.5" pivotY="0.9090909" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="207" y="32" width="10" height="185" pivotX="0.5" pivotY="0.972973" tintColor="[CONFIGURATION.palette.4]"/>
                         </AnalogClock>
                         <BooleanConfiguration id="seconds">
                             <BooleanOption id="TRUE">
                                 <Group name="Layer17" x="0" y="0" width="424" height="424">
                                     <AnalogClock x="0" y="0" width="424" height="424">
-                                        <SecondHand resource="second" x="210" y="32" width="4" height="182" pivotX="0.5" pivotY="0.989011" tintColor="[CONFIGURATION.palette.3]">
+                                        <SecondHand resource="second" x="210" y="30" width="4" height="184" pivotX="0.5" pivotY="0.9891304" tintColor="[CONFIGURATION.palette.3]">
                                             <Variant mode="AMBIENT" target="alpha" value="0"/>
                                         </SecondHand>
                                     </AnalogClock>
@@ -717,14 +717,14 @@
                 <ListOption id="fine">
                     <Group name="Layer18" x="0" y="0" width="424" height="424">
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="206" y="110" width="12" height="108" pivotX="0.5" pivotY="0.9444444" tintColor="[CONFIGURATION.palette.0]"/>
-                            <MinuteHand resource="minute" x="209" y="46" width="6" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.4]"/>
+                            <HourHand resource="hour" x="206" y="102" width="12" height="116" pivotX="0.5" pivotY="0.9482759" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="32" width="6" height="185" pivotX="0.5" pivotY="0.972973" tintColor="[CONFIGURATION.palette.4]"/>
                         </AnalogClock>
                         <BooleanConfiguration id="seconds">
                             <BooleanOption id="TRUE">
                                 <Group name="Layer19" x="0" y="0" width="424" height="424">
                                     <AnalogClock x="0" y="0" width="424" height="424">
-                                        <SecondHand resource="second" x="210" y="32" width="4" height="182" pivotX="0.5" pivotY="0.989011" tintColor="[CONFIGURATION.palette.3]">
+                                        <SecondHand resource="second" x="210" y="30" width="4" height="184" pivotX="0.5" pivotY="0.9891304" tintColor="[CONFIGURATION.palette.3]">
                                             <Variant mode="AMBIENT" target="alpha" value="0"/>
                                         </SecondHand>
                                     </AnalogClock>
@@ -1014,17 +1014,17 @@
                                 </Group>
                             </ListOption>
                         </ListConfiguration>
-                        <PartText x="299" y="184" width="72" height="30" alpha="255">
+                        <PartText x="304" y="182" width="76" height="32" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="19" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                <Font family="google_sans" size="21" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[MONTH_S]"/>
                                     </Template>
                                 </Font>
                             </Text>
                         </PartText>
-                        <PartText x="303" y="208" width="64" height="36" alpha="255">
+                        <PartText x="307" y="208" width="70" height="38" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="27" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                <Font family="google_sans" size="29" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[DAY_Z]"/>
                                     </Template>
                                 </Font>
@@ -1051,40 +1051,40 @@
                 <ListOption id="track">
                     <Group name="Layer37" x="0" y="0" width="424" height="424">
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="208" y="29" width="8" height="8">
+                            <Ellipse x="208" y="20" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="298" y="53" width="8" height="8">
+                            <Ellipse x="302" y="45" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="363" y="118" width="8" height="8">
+                            <Ellipse x="371" y="114" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="387" y="208" width="8" height="8">
+                            <Ellipse x="396" y="208" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="363" y="298" width="8" height="8">
+                            <Ellipse x="371" y="302" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="298" y="363" width="8" height="8">
+                            <Ellipse x="302" y="371" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="208" y="387" width="8" height="8">
+                            <Ellipse x="208" y="396" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="118" y="363" width="8" height="8">
+                            <Ellipse x="114" y="371" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="53" y="298" width="8" height="8">
+                            <Ellipse x="45" y="302" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="29" y="208" width="8" height="8">
+                            <Ellipse x="20" y="208" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="53" y="118" width="8" height="8">
+                            <Ellipse x="45" y="114" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
-                            <Ellipse x="118" y="53" width="8" height="8">
+                            <Ellipse x="114" y="45" width="8" height="8">
                                 <Fill color="[CONFIGURATION.palette.2]"/>
                             </Ellipse>
                         </PartDraw>
@@ -1205,17 +1205,17 @@
                                 </Group>
                             </ListOption>
                         </ListConfiguration>
-                        <PartText x="299" y="184" width="72" height="30" alpha="255">
+                        <PartText x="304" y="182" width="76" height="32" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="19" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                <Font family="google_sans" size="21" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[MONTH_S]"/>
                                     </Template>
                                 </Font>
                             </Text>
                         </PartText>
-                        <PartText x="303" y="208" width="64" height="36" alpha="255">
+                        <PartText x="307" y="208" width="70" height="38" alpha="255">
                             <Text align="CENTER" ellipsis="TRUE">
-                                <Font family="google_sans" size="27" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                <Font family="google_sans" size="29" color="[CONFIGURATION.palette.0]" weight="NORMAL">
                                     <Template>%s<Parameter expression="[DAY_Z]"/>
                                     </Template>
                                 </Font>
