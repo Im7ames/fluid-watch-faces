@@ -1,1 +1,24 @@
-<resources><string name="theme">Colour</string><string name="ring">Minute markers</string><string name="hands">Analogue hands</string><string name="seconds">Seconds hand</string><string name="digital">Digital time</string><string name="violet">Violet</string><string name="lavender">Lavender</string><string name="blue">Sky</string><string name="mint">Mint</string><string name="peach">Peach</string><string name="rose">Rose</string><string name="yellow">Lemon</string><string name="white">Monochrome</string></resources>
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="theme">Colour</string>
+    <string name="ring">Minute markers</string>
+    <string name="hands">Analogue hands</string>
+    <string name="seconds">Orbiting seconds dot</string>
+    <string name="digital">Digital time</string>
+    <string name="violet">Violet</string>
+    <string name="lavender">Lavender</string>
+    <string name="blue">Sky</string>
+    <string name="mint">Mint</string>
+    <string name="peach">Peach</string>
+    <string name="rose">Rose</string>
+    <string name="yellow">Lemon</string>
+    <string name="white">Monochrome</string>
+    <string name="typography">Time font</string>
+    <string name="bold">Google Sans</string>
+    <string name="light">Light</string>
+    <string name="compact">Compact</string>
+    <string name="large">Large</string>
+    <string name="mono">Mono</string>
+    <string name="first">Upper readout</string>
+    <string name="other">Lower readout</string>
+</resources>

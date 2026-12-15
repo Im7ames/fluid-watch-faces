@@ -41,6 +41,9 @@ public class GlanceTileTest {
                     var resources = service.onTileResourcesRequest(new ResourcesRequest.Builder().build()).get();
                     assertEquals(tile.getResourcesVersion(), resources.getVersion());
                     assertNotNull(tile.getTileTimeline().getTimelineEntries().get(0).getLayout().getRoot());
+                    String layoutDump = tile.getTileTimeline().getTimelineEntries().get(0).getLayout().getRoot().toString();
+                    assertFalse(layoutDump.contains("Customize"));
+                    assertFalse(layoutDump.contains("SettingsActivity"));
                     assertEquals(schema < 300 ? 60000L : 900000L, tile.getFreshnessIntervalMillis());
                 }
             }

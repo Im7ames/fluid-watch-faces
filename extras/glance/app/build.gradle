@@ -11,7 +11,7 @@ android {
     proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
  }
  if (project.hasProperty("unsignedDebug")) buildTypes.debug.signingConfig = null
- defaultConfig { applicationId 'com.fluid.glance'; minSdk 30; targetSdk 35; versionCode 2; versionName '1.1' }
+ defaultConfig { applicationId 'com.fluid.glance'; minSdk 30; targetSdk 35; versionCode 3; versionName '1.2' }
 }
 dependencies {
  implementation 'androidx.core:core:1.17.0'

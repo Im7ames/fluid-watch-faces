@@ -4,14 +4,11 @@ A standalone Wear OS tile for time, date, watch battery, and current weather.
 
 ## Install
 
-Download [Fluid Glance 1.1](Fluid-Glance-1.1.apk). This build uses a different
-development signing key from [1.0](Fluid-Glance.apk). If upgrading, note your
-city and display settings first, then uninstall 1.0. This clears its settings.
+Download [Fluid Glance 1.2](Fluid-Glance-1.2.apk). Install directly over 1.1. If you still use 1.0, record your settings and uninstall it first because its signing key differs.
 
 Use Android Platform Tools to connect to your watch through wireless debugging,
-then run `adb install Fluid-Glance-1.1.apk`. Swipe to the tile carousel on the watch,
-press and hold a tile, tap Add tile, and choose Fluid Glance. Tap Customize on the
-tile or open Fluid Glance from the watch's app list.
+then run `adb install -r Fluid-Glance-1.2.apk`. Swipe to the tile carousel on the watch,
+press and hold a tile, tap Add tile, and choose Fluid Glance. Open Fluid Glance from the watch’s app list to change settings. The tile only displays readings.
 
 ## Customize
 

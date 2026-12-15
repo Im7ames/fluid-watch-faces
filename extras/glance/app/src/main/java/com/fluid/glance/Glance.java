@@ -31,5 +31,5 @@ final class Glance {
                 ? percent + "% · Charging" : percent + "%";
     }
 
-    static final int[] ACCENTS = {0xffd4bbff, 0xffa8d8ff, 0xffa8dfc5, 0xffffbaa7};
+    static final int[] ACCENTS = {0xffd4bbff, 0xffa8d8ff, 0xffa8dfc5, 0xffffbaa7, 0xffdfee8e, 0xff98cd9d};
 }

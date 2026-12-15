@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <resources>
     <string name="colour">Colour</string>
     <string name="slot_top">Top</string>
@@ -83,4 +83,9 @@
     <string name="hands_arrow">Arrow</string>
     <string name="hands_spade">Spade</string>
     <string name="hands_obelisk">Obelisk</string>
+    <string name="colour_seafoam">Seafoam</string>
+    <string name="rim_shape">Dial rim</string>
+    <string name="rim_circle">Circle</string>
+    <string name="rim_petal">Scalloped</string>
+    <string name="rim_off">None</string>
 </resources>

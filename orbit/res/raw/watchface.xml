@@ -1,1 +1,349 @@
-<WatchFace width="450" height="450"><UserConfigurations><ColorConfiguration id="theme" displayName="theme" defaultValue="violet"><ColorOption id="violet" displayName="violet" colors="#40347E"/><ColorOption id="lavender" displayName="lavender" colors="#C9B9FF"/><ColorOption id="blue" displayName="blue" colors="#95CAFF"/><ColorOption id="mint" displayName="mint" colors="#9BD8BE"/><ColorOption id="peach" displayName="peach" colors="#FFB69F"/><ColorOption id="rose" displayName="rose" colors="#F6B2CF"/><ColorOption id="yellow" displayName="yellow" colors="#EBD77F"/><ColorOption id="white" displayName="white" colors="#E5E2E9"/></ColorConfiguration><BooleanConfiguration id="ring" displayName="ring" screenReaderText="ring" defaultValue="TRUE"/><BooleanConfiguration id="hands" displayName="hands" screenReaderText="hands" defaultValue="TRUE"/><BooleanConfiguration id="seconds" displayName="seconds" screenReaderText="seconds" defaultValue="TRUE"/><BooleanConfiguration id="digital" displayName="digital" screenReaderText="digital" defaultValue="TRUE"/></UserConfigurations><Scene backgroundColor="#000000"><BooleanConfiguration id="ring"><BooleanOption id="TRUE"><Group x="185" y="0" width="80" height="450" angle="0"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">00</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="30"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">05</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="60"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">10</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="90"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">15</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="120"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">20</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="150"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">25</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="180"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">30</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="210"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">35</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="240"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">40</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="270"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">45</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="300"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">50</Font></Text></PartText></Group><Group x="185" y="0" width="80" height="450" angle="330"><PartText x="0" y="13" width="80" height="38"><Text><Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFFFF">55</Font></Text></PartText></Group></BooleanOption><BooleanOption id="FALSE"/></BooleanConfiguration><BooleanConfiguration id="digital"><BooleanOption id="TRUE"><DigitalClock x="85" y="115" width="280" height="220"><TimeText x="0" y="0" width="280" height="110" format="hh"><Font family="SYNC_TO_DEVICE" weight="BOLD" size="112" color="[CONFIGURATION.theme]"/></TimeText><TimeText x="0" y="110" width="280" height="110" format="mm"><Font family="SYNC_TO_DEVICE" weight="BOLD" size="112" color="[CONFIGURATION.theme]"/></TimeText></DigitalClock></BooleanOption><BooleanOption id="FALSE"/></BooleanConfiguration><BooleanConfiguration id="hands"><BooleanOption id="TRUE"><AnalogClock x="0" y="0" width="450" height="450"><HourHand resource="hour" x="216" y="113" width="18" height="112" pivotX="0.5" pivotY="1"/><MinuteHand resource="minute" x="220" y="70" width="10" height="155" pivotX="0.5" pivotY="1"/></AnalogClock></BooleanOption><BooleanOption id="FALSE"/></BooleanConfiguration><BooleanConfiguration id="seconds"><BooleanOption id="TRUE"><AnalogClock x="0" y="0" width="450" height="450"><SecondHand resource="second" x="223" y="75" width="4" height="150" pivotX="0.5" pivotY="1"><Variant mode="AMBIENT" target="alpha" value="0"/></SecondHand></AnalogClock></BooleanOption><BooleanOption id="FALSE"/></BooleanConfiguration></Scene></WatchFace>
+<?xml version='1.0' encoding='UTF-8'?>
+<WatchFace width="450" height="450">
+    <UserConfigurations>
+        <ColorConfiguration id="theme" displayName="theme" defaultValue="violet">
+            <ColorOption id="violet" displayName="violet" colors="#B8A4FF"/>
+            <ColorOption id="lavender" displayName="lavender" colors="#C9B9FF"/>
+            <ColorOption id="blue" displayName="blue" colors="#95CAFF"/>
+            <ColorOption id="mint" displayName="mint" colors="#9BD8BE"/>
+            <ColorOption id="peach" displayName="peach" colors="#FFB69F"/>
+            <ColorOption id="rose" displayName="rose" colors="#F6B2CF"/>
+            <ColorOption id="yellow" displayName="yellow" colors="#EBD77F"/>
+            <ColorOption id="white" displayName="white" colors="#E5E2E9"/>
+        </ColorConfiguration>
+        <BooleanConfiguration id="ring" displayName="ring" screenReaderText="ring" defaultValue="TRUE"/>
+        <BooleanConfiguration id="hands" displayName="hands" screenReaderText="hands" defaultValue="TRUE"/>
+        <BooleanConfiguration id="seconds" displayName="seconds" screenReaderText="seconds" defaultValue="TRUE"/>
+        <BooleanConfiguration id="digital" displayName="digital" screenReaderText="digital" defaultValue="TRUE"/>
+        <ListConfiguration id="typography" displayName="typography" defaultValue="bold">
+            <ListOption id="bold" displayName="bold"/>
+            <ListOption id="light" displayName="light"/>
+            <ListOption id="compact" displayName="compact"/>
+            <ListOption id="large" displayName="large"/>
+            <ListOption id="mono" displayName="mono"/>
+        </ListConfiguration>
+    </UserConfigurations>
+    <Scene backgroundColor="#000000">
+        <BooleanConfiguration id="ring">
+            <BooleanOption id="TRUE">
+                <Group x="0" y="0" width="450" height="450" name="ring">
+                    <Variant mode="AMBIENT" target="alpha" value="95"/>
+                    <PartText x="202" y="23" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="[CONFIGURATION.theme.0]">00</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="297" y="48" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">05</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="367" y="115" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">10</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="392" y="207" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="[CONFIGURATION.theme.0]">15</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="367" y="299" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">20</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="297" y="366" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">25</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="202" y="391" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="[CONFIGURATION.theme.0]">30</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="107" y="366" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">35</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="37" y="299" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">40</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="12" y="207" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="[CONFIGURATION.theme.0]">45</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="37" y="115" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">50</Font>
+                        </Text>
+                    </PartText>
+                    <PartText x="107" y="48" width="46" height="36">
+                        <Text align="CENTER">
+                            <Font family="google_sans" size="23" color="#CDCBD5">55</Font>
+                        </Text>
+                    </PartText>
+                </Group>
+            </BooleanOption>
+        </BooleanConfiguration>
+        <BooleanConfiguration id="seconds">
+            <BooleanOption id="TRUE">
+                <Group x="0" y="0" width="450" height="450" name="seconds">
+                    <Variant mode="AMBIENT" target="alpha" value="0"/>
+                    <PartDraw x="0" y="0" width="450" height="450" alpha="82">
+                        <Ellipse x="13" y="13" width="424" height="424">
+                            <Stroke color="[CONFIGURATION.theme.0]" thickness="2"/>
+                        </Ellipse>
+                    </PartDraw>
+                    <AnalogClock x="0" y="0" width="450" height="450">
+                        <SecondHand resource="second" x="218" y="6" width="14" height="219" pivotX=".5" pivotY="1" tintColor="[CONFIGURATION.theme.0]">
+                            <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        </SecondHand>
+                    </AnalogClock>
+                </Group>
+            </BooleanOption>
+        </BooleanConfiguration>
+        <BooleanConfiguration id="digital">
+            <BooleanOption id="TRUE">
+                <Group x="0" y="0" width="450" height="450" name="digital">
+                    <ListConfiguration id="typography">
+                        <ListOption id="bold">
+                            <DigitalClock x="59" y="85" width="332" height="135">
+                                <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                    <Font size="94" family="google_sans" weight="NORMAL" color="[CONFIGURATION.theme.0]"/>
+                                </TimeText>
+                            </DigitalClock>
+                        </ListOption>
+                        <ListOption id="light">
+                            <DigitalClock x="59" y="85" width="332" height="135">
+                                <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                    <Font size="96" family="sans-serif" weight="LIGHT" color="[CONFIGURATION.theme.0]"/>
+                                </TimeText>
+                            </DigitalClock>
+                        </ListOption>
+                        <ListOption id="compact">
+                            <DigitalClock x="59" y="85" width="332" height="135">
+                                <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                    <Font size="85" family="sans-serif-condensed" weight="BOLD" color="[CONFIGURATION.theme.0]"/>
+                                </TimeText>
+                            </DigitalClock>
+                        </ListOption>
+                        <ListOption id="large">
+                            <DigitalClock x="59" y="85" width="332" height="135">
+                                <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                    <Font size="99" family="google_sans" weight="NORMAL" color="[CONFIGURATION.theme.0]"/>
+                                </TimeText>
+                            </DigitalClock>
+                        </ListOption>
+                        <ListOption id="mono">
+                            <DigitalClock x="59" y="85" width="332" height="135">
+                                <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                    <Font size="89" family="monospace" weight="NORMAL" color="[CONFIGURATION.theme.0]"/>
+                                </TimeText>
+                            </DigitalClock>
+                        </ListOption>
+                    </ListConfiguration>
+                </Group>
+            </BooleanOption>
+        </BooleanConfiguration>
+        <BooleanConfiguration id="hands">
+            <BooleanOption id="TRUE">
+                <Group x="0" y="0" width="450" height="450" name="hands">
+                    <PartDraw x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Ellipse x="95" y="221" width="132" height="132">
+                            <Fill color="[CONFIGURATION.theme.0]"/>
+                        </Ellipse>
+                        <Ellipse x="158" y="229" width="6" height="6">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="186" y="237" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="207" y="258" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="213" y="284" width="6" height="6">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="207" y="312" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="186" y="333" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="158" y="339" width="6" height="6">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="132" y="333" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="111" y="312" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="103" y="284" width="6" height="6">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="111" y="258" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                        <Ellipse x="131" y="237" width="4" height="4">
+                            <Fill color="#15121F"/>
+                        </Ellipse>
+                    </PartDraw>
+                    <Group name="Active" x="0" y="0" width="450" height="450" alpha="255">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <AnalogClock x="95" y="221" width="132" height="132">
+                            <HourHand x="60" y="29" width="12" height="43" pivotX="0.5" pivotY="0.8604651162790697" resource="hour" tintColor="#17151E"/>
+                            <MinuteHand x="63" y="15" width="7" height="55" pivotX="0.42857142857142855" pivotY="0.9272727272727272" resource="minute" tintColor="#17151E"/>
+                        </AnalogClock>
+                        <PartDraw x="0" y="0" width="450" height="450">
+                            <Ellipse x="154" y="280" width="14" height="14">
+                                <Fill color="#17151E"/>
+                            </Ellipse>
+                            <Ellipse x="159" y="285" width="4" height="4">
+                                <Fill color="[CONFIGURATION.theme.0]"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                    <Group name="Ambient" x="0" y="0" width="450" height="450" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="175"/>
+                        <PartDraw x="0" y="0" width="450" height="450">
+                            <Ellipse x="96" y="222" width="130" height="130">
+                                <Stroke color="[CONFIGURATION.theme.0]" thickness="2"/>
+                            </Ellipse>
+                        </PartDraw>
+                        <AnalogClock x="95" y="221" width="132" height="132">
+                            <HourHand x="60" y="29" width="12" height="43" pivotX="0.5" pivotY="0.8604651162790697" resource="hour" tintColor="[CONFIGURATION.theme.0]"/>
+                            <MinuteHand x="63" y="15" width="7" height="55" pivotX="0.42857142857142855" pivotY="0.9272727272727272" resource="minute" tintColor="[CONFIGURATION.theme.0]"/>
+                        </AnalogClock>
+                        <PartDraw x="0" y="0" width="450" height="450">
+                            <Ellipse x="154" y="280" width="14" height="14">
+                                <Fill color="[CONFIGURATION.theme.0]"/>
+                            </Ellipse>
+                            <Ellipse x="159" y="285" width="4" height="4">
+                                <Fill color="#000000"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </Group>
+            </BooleanOption>
+        </BooleanConfiguration>
+        <BooleanConfiguration id="digital">
+            <BooleanOption id="FALSE">
+                <Group name="Fallback" x="0" y="0" width="450" height="450">
+                    <BooleanConfiguration id="hands">
+                        <BooleanOption id="FALSE">
+                            <Group name="Time" x="0" y="0" width="450" height="450">
+                                <ListConfiguration id="typography">
+                                    <ListOption id="bold">
+                                        <DigitalClock x="59" y="85" width="332" height="135">
+                                            <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                            <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                                <Font size="94" family="google_sans" weight="NORMAL" color="[CONFIGURATION.theme.0]"/>
+                                            </TimeText>
+                                        </DigitalClock>
+                                    </ListOption>
+                                    <ListOption id="light">
+                                        <DigitalClock x="59" y="85" width="332" height="135">
+                                            <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                            <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                                <Font size="96" family="sans-serif" weight="LIGHT" color="[CONFIGURATION.theme.0]"/>
+                                            </TimeText>
+                                        </DigitalClock>
+                                    </ListOption>
+                                    <ListOption id="compact">
+                                        <DigitalClock x="59" y="85" width="332" height="135">
+                                            <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                            <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                                <Font size="85" family="sans-serif-condensed" weight="BOLD" color="[CONFIGURATION.theme.0]"/>
+                                            </TimeText>
+                                        </DigitalClock>
+                                    </ListOption>
+                                    <ListOption id="large">
+                                        <DigitalClock x="59" y="85" width="332" height="135">
+                                            <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                            <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                                <Font size="99" family="google_sans" weight="NORMAL" color="[CONFIGURATION.theme.0]"/>
+                                            </TimeText>
+                                        </DigitalClock>
+                                    </ListOption>
+                                    <ListOption id="mono">
+                                        <DigitalClock x="59" y="85" width="332" height="135">
+                                            <Variant mode="AMBIENT" target="alpha" value="150"/>
+                                            <TimeText x="0" y="0" width="332" height="135" align="CENTER" format="hh:mm" hourFormat="SYNC_TO_DEVICE">
+                                                <Font size="89" family="monospace" weight="NORMAL" color="[CONFIGURATION.theme.0]"/>
+                                            </TimeText>
+                                        </DigitalClock>
+                                    </ListOption>
+                                </ListConfiguration>
+                            </Group>
+                        </BooleanOption>
+                    </BooleanConfiguration>
+                </Group>
+            </BooleanOption>
+        </BooleanConfiguration>
+        <ComplicationSlot slotId="1" x="239" y="239" width="116" height="44" isCustomizable="TRUE" displayName="first" supportedTypes="SHORT_TEXT MONOCHROMATIC_IMAGE EMPTY">
+            <DefaultProviderPolicy defaultSystemProvider="DAY_AND_DATE" defaultSystemProviderType="SHORT_TEXT"/>
+            <BoundingBox x="0" y="0" width="116" height="44"/>
+            <Complication type="EMPTY"/>
+            <Complication type="SHORT_TEXT">
+                <Group x="0" y="0" width="116" height="44" name="SHORT_TEXT1">
+                    <Variant mode="AMBIENT" target="alpha" value="130"/>
+                    <PartText x="0" y="0" width="116" height="44">
+                        <Text align="CENTER" ellipsis="TRUE">
+                            <Font family="google_sans" size="25" color="#F3F0FC">
+                                <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/>
+                                </Template>
+                            </Font>
+                        </Text>
+                    </PartText>
+                </Group>
+            </Complication>
+            <Complication type="MONOCHROMATIC_IMAGE">
+                <Group x="0" y="0" width="116" height="44" name="MONOCHROMATIC_IMAGE1">
+                    <Variant mode="AMBIENT" target="alpha" value="130"/>
+                    <PartImage x="42" y="6" width="32" height="32" tintColor="[CONFIGURATION.theme.0]">
+                        <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+                    </PartImage>
+                </Group>
+            </Complication>
+        </ComplicationSlot>
+        <ComplicationSlot slotId="2" x="239" y="288" width="116" height="44" isCustomizable="TRUE" displayName="other" supportedTypes="SHORT_TEXT MONOCHROMATIC_IMAGE EMPTY">
+            <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT"/>
+            <BoundingBox x="0" y="0" width="116" height="44"/>
+            <Complication type="EMPTY"/>
+            <Complication type="SHORT_TEXT">
+                <Group x="0" y="0" width="116" height="44" name="SHORT_TEXT2">
+                    <Variant mode="AMBIENT" target="alpha" value="130"/>
+                    <PartText x="0" y="0" width="116" height="44">
+                        <Text align="CENTER" ellipsis="TRUE">
+                            <Font family="google_sans" size="33" color="[CONFIGURATION.theme.0]">
+                                <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/>
+                                </Template>
+                            </Font>
+                        </Text>
+                    </PartText>
+                </Group>
+            </Complication>
+            <Complication type="MONOCHROMATIC_IMAGE">
+                <Group x="0" y="0" width="116" height="44" name="MONOCHROMATIC_IMAGE2">
+                    <Variant mode="AMBIENT" target="alpha" value="130"/>
+                    <PartImage x="42" y="6" width="32" height="32" tintColor="[CONFIGURATION.theme.0]">
+                        <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+                    </PartImage>
+                </Group>
+            </Complication>
+        </ComplicationSlot>
+    </Scene>
+</WatchFace>

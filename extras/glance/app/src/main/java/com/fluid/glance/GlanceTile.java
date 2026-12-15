@@ -2,7 +2,6 @@ package com.fluid.glance;
 
 import android.content.SharedPreferences;
 import androidx.concurrent.futures.ResolvableFuture;
-import androidx.wear.protolayout.ActionBuilders.*;
 import androidx.wear.protolayout.DeviceParametersBuilders.DeviceParameters;
 import androidx.wear.protolayout.LayoutElementBuilders.*;
 import androidx.wear.protolayout.ModifiersBuilders.*;
@@ -25,9 +24,9 @@ import static androidx.wear.protolayout.DimensionBuilders.*;
 import static androidx.wear.protolayout.LayoutElementBuilders.*;
 
 public final class GlanceTile extends TileService {
-    private static final String VERSION = "glance-2";
+    private static final String VERSION = "glance-3";
     private static final float[] SCALES = {1f, .87f, 1.11f};
-    private static final int INK = 0xfff1eaf6;
+    private static final int INK = 0xfff3f3ed;
 
     @Override protected ListenableFuture<Tile> onTileRequest(TileRequest request) {
         var app = getApplicationContext();
@@ -41,7 +40,10 @@ public final class GlanceTile extends TileService {
         if (p.getBoolean("time", true)) {
             String pattern = Glance.clockPattern(this);
             String current = now.format(DateTimeFormatter.ofPattern(pattern, Locale.getDefault()));
-            float size = (p.getInt("layout", 0) == 0 ? 30 : 24) * SCALES[p.getInt("size", 0)];
+            float available = device == null || device.getScreenWidthDp() < 100
+                    ? 162 : Math.min(device.getScreenWidthDp() - 30, 176);
+            float size = Math.min(available / (pattern.contains("a") ? 4.65f : 3.25f),
+                    (p.getInt("layout", 0) == 0 ? 41 : 34) * SCALES[p.getInt("size", 0)]);
             int color = Glance.ACCENTS[p.getInt("accent", 0)];
             if (dynamic && p.getBoolean("liveClock", true)) {
                 try {
@@ -82,6 +84,8 @@ public final class GlanceTile extends TileService {
         float scale = SCALES[p.getInt("size", 0)];
         float width = device == null || device.getScreenWidthDp() < 100
                 ? 162 : Math.min(device.getScreenWidthDp() - 30, 176);
+        // A dark tint from the selected palette keeps most of the tile black.
+        int tint = 0xff000000 | ((accent & 0x00f8f8f8) >>> 3);
         int layout = p.getInt("layout", 0);
         Column.Builder stack = new Column.Builder().setWidth(dp(width)).setHorizontalAlignment(HORIZONTAL_ALIGN_CENTER);
         boolean showDate = p.getBoolean("date", true);
@@ -89,7 +93,7 @@ public final class GlanceTile extends TileService {
         boolean showWeather = p.getBoolean("weather", true);
 
         if (layout == 1 && showWeather) {
-            stack.addContent(pill(Weather.value(p), width, 34, 16 * scale, accent, 0xff332742));
+            stack.addContent(pill(Weather.value(p), width * .86f, 28, 12 * scale, accent, tint));
             gap(stack, 5);
         }
         if (clock != null) stack.addContent(clock);
@@ -101,25 +105,22 @@ public final class GlanceTile extends TileService {
             if (separator >= 0) weather = weather.substring(0, separator);
             String battery = Glance.battery(this).replace(" · Charging", " ⚡");
             stack.addContent(new Row.Builder()
-                    .addContent(pill(battery, (width - 4) / 2, 31, 12 * scale, INK, 0xff28252f))
+                    .addContent(pill(battery, (width - 4) / 2, 31, 12 * scale, INK, 0xff171817))
                     .addContent(new Spacer.Builder().setWidth(dp(4)).build())
-                    .addContent(pill(weather, (width - 4) / 2, 31, 12 * scale, accent, 0xff332742)).build());
+                    .addContent(pill(weather, (width - 4) / 2, 31, 12 * scale, accent, tint)).build());
         } else {
-            if (showBattery) stack.addContent(pill("Battery  " + Glance.battery(this), width, 23, 11 * scale, INK, 0xff28252f));
+            if (showBattery) stack.addContent(pill("Battery  " + Glance.battery(this), width * .90f, 24, 12 * scale, INK, 0xff171817));
             if (showWeather && layout != 1) {
-                if (showBattery) gap(stack, 3);
-                stack.addContent(pill(Weather.value(p), width, 23, 11 * scale, accent, 0xff332742));
+                if (showBattery) gap(stack, 4);
+                stack.addContent(pill(Weather.value(p), width * .83f, 24, 11 * scale, accent, tint));
             }
         }
-        gap(stack, 5);
-        Clickable edit = new Clickable.Builder().setId("settings").setOnClick(new LaunchAction.Builder()
-                .setAndroidActivity(new AndroidActivity.Builder().setPackageName(getPackageName())
-                        .setClassName(SettingsActivity.class.getName()).build()).build()).build();
-        stack.addContent(new Box.Builder().setWidth(dp(84)).setHeight(dp(24))
-                .setModifiers(new Modifiers.Builder().setClickable(edit).setBackground(background(0xff292531, 12)).build())
-                .addContent(text(new StringProp.Builder("Customize").build(), 10, accent, true)).build());
+        if (clock == null && !showDate && !showBattery && !showWeather) {
+            stack.addContent(text(new StringProp.Builder("Open Fluid Glance").build(), 13, accent, true));
+            stack.addContent(text(new StringProp.Builder("to choose readings").build(), 12, INK, false));
+        }
         return new Box.Builder().setWidth(expand()).setHeight(expand())
-                .setModifiers(new Modifiers.Builder().setBackground(background(0xff141219, 0)).build())
+                .setModifiers(new Modifiers.Builder().setBackground(background(0xff000000, 0)).build())
                 .addContent(stack.build()).build();
     }
 

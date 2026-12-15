@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.fluid.watchface.meridian" android:versionCode="2" android:versionName="1.1">
+    package="com.fluid.watchface.meridian" android:versionCode="3" android:versionName="2.0">
     <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="35" />
     <uses-feature android:name="android.hardware.type.watch" android:required="true" />
     <application android:label="Meridian" android:hasCode="false">
