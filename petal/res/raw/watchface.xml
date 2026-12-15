@@ -1,0 +1,1223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<WatchFace width="424" height="424">
+    <UserConfigurations>
+        <ColorConfiguration id="palette" displayName="colour" defaultValue="seafoam">
+            <ColorOption id="seafoam" displayName="colour_seafoam" colors="#D9EED8 #98CD9D #649570 #70BBD1 #487556"/>
+            <ColorOption id="classic" displayName="colour_classic" colors="#FFFFFF #FFFFFF #76E57A #FF232B #366938"/>
+            <ColorOption id="fog" displayName="colour_fog" colors="#E7F9FB #C9D7DE #829EA6 #98E6E3 #3B484C"/>
+            <ColorOption id="canyon" displayName="colour_canyon" colors="#FFE8E1 #FFB5A3 #C37F71 #FF493F #593A33"/>
+            <ColorOption id="olive" displayName="colour_olive" colors="#EAF5D9 #B1C1A9 #868F8A #A0D47D #3D413F"/>
+            <ColorOption id="obsidian" displayName="colour_obsidian" colors="#DAE2FE #B2C8FB #7780B1 #9DB2FF #363A51"/>
+            <ColorOption id="flare" displayName="colour_flare" colors="#FFDAF7 #FFA6C1 #C95D7C #FF297C #5C2A39"/>
+            <ColorOption id="pistachio" displayName="colour_pistachio" colors="#FDFBC1 #DFEE8E #7B9357 #CDEE17 #384328"/>
+            <ColorOption id="linen" displayName="colour_linen" colors="#F6EFDF #CAC6B7 #7A756C #EEC8A0 #383531"/>
+            <ColorOption id="grapefruit" displayName="colour_grapefruit" colors="#EED1CB #FF7888 #703839 #FF6B42 #33191A"/>
+            <ColorOption id="pigeon" displayName="colour_pigeon" colors="#D0D5D5 #A7B7C7 #626C74 #E79182 #2D3135"/>
+            <ColorOption id="dusk" displayName="colour_dusk" colors="#E0E1F9 #B7BEF4 #3C4371 #FD9D80 #1B1E33"/>
+            <ColorOption id="moonstone" displayName="colour_moonstone" colors="#D9DFF7 #B8C4FF #565E77 #B1A3EF #272B36"/>
+            <ColorOption id="ivy" displayName="colour_ivy" colors="#E3EAE4 #C6D5CF #627770 #D5EEAE #2D3633"/>
+            <ColorOption id="porcelain" displayName="colour_porcelain" colors="#E8E2D9 #C2BEB9 #73665E #EFD0BA #342E2B"/>
+            <ColorOption id="iris" displayName="colour_iris" colors="#B8C5FF #7286E4 #6067A7 #E3FBA1 #2C2F4C"/>
+            <ColorOption id="lemongrass" displayName="colour_lemongrass" colors="#F9FFE9 #E7EF9B #7D8F6B #A6A5FF #394131"/>
+            <ColorOption id="jade" displayName="colour_jade" colors="#EFF3E1 #CADBA2 #818B6D #FDECA0 #3B3F32"/>
+            <ColorOption id="indigo" displayName="colour_indigo" colors="#F0EFFE #9AB2F9 #5B67A2 #FFAEFA #292F4A"/>
+            <ColorOption id="peony" displayName="colour_peony" colors="#FFF9FA #FF7E9C #A8677C #C0A5FF #4D2F39"/>
+            <ColorOption id="terra" displayName="colour_terra" colors="#FFF6E2 #EAD2C1 #A18E81 #E1BDA4 #4A413B"/>
+            <ColorOption id="pebble" displayName="colour_pebble" colors="#DCD7CA #B2AB97 #9A9A8B #C6BAB2 #46463F"/>
+            <ColorOption id="moss" displayName="colour_moss" colors="#D3D7D3 #889288 #91AE83 #ADC3AD #42503C"/>
+            <ColorOption id="meadow" displayName="colour_meadow" colors="#B5E4C2 #93CC85 #FCFFB6 #E3FF8E #737553"/>
+            <ColorOption id="glacier" displayName="colour_glacier" colors="#7CB3E5 #4B5EA3 #A3BDFF #2295FF #4A5675"/>
+            <ColorOption id="atlantic" displayName="colour_atlantic" colors="#C6DFFB #A3CCFB #708FDF #7584B9 #334166"/>
+            <ColorOption id="azalea" displayName="colour_azalea" colors="#FFBDF8 #D99CD5 #D1ABE3 #FF79FA #604E68"/>
+            <ColorOption id="hibiscus" displayName="colour_hibiscus" colors="#EF80F5 #FF3232 #E57F7D #D11F49 #693A39"/>
+            <ColorOption id="sunflower" displayName="colour_sunflower" colors="#DCD7CA #7A7A7A #A18E81 #FCFF7A #4A413B"/>
+            <ColorOption id="redeye" displayName="colour_redeye" colors="#DCD7CA #7A7A7A #D0D0D0 #FF3E32 #5F5F5F"/>
+            <ColorOption id="bloom" displayName="colour_bloom" colors="#CFE7D9 #ACC4B5 #7BA38B #F472FF #384A3F"/>
+            <ColorOption id="autumn" displayName="colour_autumn" colors="#DFE0CE #FCFFB6 #B99982 #FF7253 #55463B"/>
+            <ColorOption id="sonic" displayName="colour_sonic" colors="#E4EDF8 #CADAEB #6F8194 #EDFC92 #333B44"/>
+            <ColorOption id="cottoncandy" displayName="colour_cottoncandy" colors="#BED3EC #A3CCFB #7CC8F3 #FF61D3 #395C6F"/>
+            <ColorOption id="rosebush" displayName="colour_rosebush" colors="#FFBACF #DA7DB5 #FC64AD #9DF89B #732E4F"/>
+            <ColorOption id="icecream" displayName="colour_icecream" colors="#FFBDF8 #DA7DD1 #FF79FA #4DC9FF #753773"/>
+            <ColorOption id="cedar" displayName="colour_cedar" colors="#CDFFF3 #84A479 #EBD7C9 #FFB891 #6C625C"/>
+            <ColorOption id="jester" displayName="colour_jester" colors="#C4C6C1 #7092EA #FFE454 #CE7FB3 #756826"/>
+            <ColorOption id="beachball" displayName="colour_beachball" colors="#D1FF87 #52FF95 #3BAFF0 #FF5EEF #1B506E"/>
+            <ColorOption id="ooze" displayName="colour_ooze" colors="#C5FF97 #72F95C #84D5C1 #FF774D #3C6158"/>
+            <ColorOption id="system" displayName="colour_system" colors="#C8E2FF #FF5942 #6AC6FA #C5FE4B #305B73"/>
+            <ColorOption id="nocturnal" displayName="colour_nocturnal" colors="#72B8F8 #6DFFA8 #83AFC7 #C273FF #3C505B"/>
+            <ColorOption id="petal" displayName="colour_petal" colors="#FFA6DB #B98DFF #99F3FF #AFFA8B #466F75"/>
+            <ColorOption id="carnival" displayName="colour_carnival" colors="#D6FA8B #2BB2FF #F94BEC #F94968 #72226C"/>
+            <ColorOption id="paradise" displayName="colour_paradise" colors="#FFB053 #0CC5FF #8FFFF8 #F767FA #417572"/>
+            <ColorOption id="nightcrawler" displayName="colour_nightcrawler" colors="#FFA8FC #FF8A00 #199AE2 #5FFF26 #0B4667"/>
+            <ColorOption id="cosmic" displayName="colour_cosmic" colors="#00FF6A #007EF2 #FF41F7 #E4FF41 #751D71"/>
+            <ColorOption id="unicorn" displayName="colour_unicorn" colors="#FFF6E2 #D5BEAD #3BAFF0 #FF5EEF #1B506E"/>
+            <ColorOption id="campari" displayName="colour_campari" colors="#FF96A9 #FF3C6B #FF8469 #FF5E3B #753C30"/>
+            <ColorOption id="terminus" displayName="colour_terminus" colors="#D9D9D9 #95B5A9 #ADD63C #BBFC02 #4F621B"/>
+            <ColorOption id="freeze" displayName="colour_freeze" colors="#9DADC0 #D8E2E2 #889AA7 #FFFFFF #3E464C"/>
+            <ColorOption id="aquifer" displayName="colour_aquifer" colors="#AFD4FF #D8E2E2 #32A9FF #FFFFFF #174D75"/>
+            <ColorOption id="sterling" displayName="colour_sterling" colors="#F4F6FF #A2A8C0 #616479 #B1BEF9 #2C2E37"/>
+            <ColorOption id="parakeet" displayName="colour_parakeet" colors="#8C9DB0 #6F8194 #CADAEB #0BC35F #5C646C"/>
+            <ColorOption id="chlorophyll" displayName="colour_chlorophyll" colors="#51FF77 #8DEF75 #A4EDB4 #00C22B #4B6D52"/>
+            <ColorOption id="celadon" displayName="colour_celadon" colors="#C5E0B1 #C2FD93 #A2C984 #D9F9C0 #4A5C3C"/>
+            <ColorOption id="vermillion" displayName="colour_vermillion" colors="#E22B41 #CE3C5F #DE3D5A #FA3D5F #661C29"/>
+            <ColorOption id="sunbeam" displayName="colour_sunbeam" colors="#D2E4FF #9FAFC7 #616479 #FFDDC9 #2C2E37"/>
+            <ColorOption id="montauk" displayName="colour_montauk" colors="#C6DFFB #95B5A9 #708FDF #7584B9 #334166"/>
+            <ColorOption id="algae" displayName="colour_algae" colors="#F9FFEA #C5F9C7 #699156 #F1FF9E #304227"/>
+            <ColorOption id="kiwi" displayName="colour_kiwi" colors="#D4EBBD #BBE096 #90A07F #FFABC9 #42493A"/>
+            <ColorOption id="icy" displayName="colour_icy" colors="#BDBDC5 #FF3767 #DEFFCE #7FF0FF #66755E"/>
+            <ColorOption id="beetle" displayName="colour_beetle" colors="#B0B7FF #C378D5 #80BCDE #B7FF9E #3A5666"/>
+            <ColorOption id="tourmaline" displayName="colour_tourmaline" colors="#B0B7FF #FF197A #80DECD #FFAED0 #3A665E"/>
+            <ColorOption id="peacock" displayName="colour_peacock" colors="#A3DEFF #7CB3E5 #2D81FF #B6FF3E #143B75"/>
+            <ColorOption id="mariner" displayName="colour_mariner" colors="#96CDFF #778FB3 #006BE9 #23CAFF #00316B"/>
+        </ColorConfiguration>
+        <ListConfiguration id="typeface" displayName="typeface" defaultValue="google_sans">
+            <ListOption id="google_sans" displayName="typeface_google_sans"/>
+            <ListOption id="serif" displayName="typeface_serif"/>
+            <ListOption id="monospace" displayName="typeface_monospace"/>
+            <ListOption id="sans-serif" displayName="typeface_sans_serif"/>
+        </ListConfiguration>
+        <ListConfiguration id="dial" displayName="dial" defaultValue="petal">
+            <ListOption id="petal" displayName="dial_petal"/>
+            <ListOption id="bloom" displayName="dial_bloom"/>
+            <ListOption id="round" displayName="dial_round"/>
+        </ListConfiguration>
+        <ListConfiguration id="markers" displayName="markers" defaultValue="dots">
+            <ListOption id="dots" displayName="markers_dots"/>
+            <ListOption id="lines" displayName="markers_lines"/>
+            <ListOption id="numbers" displayName="markers_numbers"/>
+            <ListOption id="quarters" displayName="markers_quarters"/>
+            <ListOption id="full" displayName="markers_full"/>
+            <ListOption id="none" displayName="markers_none"/>
+        </ListConfiguration>
+        <ListConfiguration id="style" displayName="style" defaultValue="baton">
+            <ListOption id="baton" displayName="style_baton"/>
+            <ListOption id="fine" displayName="style_fine"/>
+            <ListOption id="none" displayName="style_none"/>
+        </ListConfiguration>
+        <ListConfiguration id="ambient" displayName="ambient" defaultValue="hybrid">
+            <ListOption id="hybrid" displayName="ambient_hybrid"/>
+            <ListOption id="digital" displayName="ambient_digital"/>
+            <ListOption id="calendar" displayName="ambient_calendar"/>
+            <ListOption id="analog" displayName="ambient_analog"/>
+            <ListOption id="track" displayName="ambient_track"/>
+            <ListOption id="outline" displayName="ambient_outline"/>
+            <ListOption id="full" displayName="ambient_full"/>
+        </ListConfiguration>
+        <BooleanConfiguration id="seconds" displayName="seconds" defaultValue="TRUE"/>
+        <BooleanConfiguration id="date" displayName="date" defaultValue="TRUE"/>
+    </UserConfigurations>
+    <Scene backgroundColor="#000000">
+        <Group name="Layer0" x="0" y="0" width="424" height="424">
+            <Variant mode="AMBIENT" target="alpha" value="0"/>
+            <PartImage x="0" y="0" width="424" height="424" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="face0"/>
+            </PartImage>
+            <ListConfiguration id="dial">
+                <ListOption id="petal">
+                    <Group name="Layer1" x="0" y="0" width="424" height="424">
+                        <PartImage x="0" y="0" width="424" height="424" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="face12"/>
+                        </PartImage>
+                    </Group>
+                </ListOption>
+                <ListOption id="bloom">
+                    <Group name="Layer2" x="0" y="0" width="424" height="424">
+                        <PartImage x="0" y="0" width="424" height="424" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="face6"/>
+                        </PartImage>
+                    </Group>
+                </ListOption>
+                <ListOption id="round">
+                    <Group name="Layer3" x="0" y="0" width="424" height="424">
+                        <PartImage x="0" y="0" width="424" height="424" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="face0"/>
+                        </PartImage>
+                    </Group>
+                </ListOption>
+            </ListConfiguration>
+            <ListConfiguration id="markers">
+                <ListOption id="dots">
+                    <Group name="Layer4" x="0" y="0" width="424" height="424">
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="208" y="29" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="298" y="53" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="363" y="118" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="387" y="208" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="363" y="298" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="298" y="363" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="208" y="387" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="118" y="363" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="53" y="298" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="29" y="208" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="53" y="118" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="118" y="53" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+                <ListOption id="numbers">
+                    <Group name="Layer5" x="0" y="0" width="424" height="424">
+                        <PartText x="195" y="22" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">12</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="283" y="45" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">1</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="347" y="110" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">2</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="371" y="198" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">3</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="347" y="286" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">4</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="283" y="350" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">5</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="195" y="374" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">6</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="107" y="350" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">7</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="42" y="286" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">8</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="19" y="198" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">9</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="42" y="110" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">10</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="107" y="45" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">11</Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+                <ListOption id="lines">
+                    <Group name="Layer6" x="0" y="0" width="424" height="424">
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Line startX="212.0" startY="40.0" endX="212.0" endY="26.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="298.0" startY="63.04" endX="305.0" endY="50.92">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="360.96" startY="126.0" endX="373.08" endY="119.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="384.0" startY="212.0" endX="398.0" endY="212.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="360.96" startY="298.0" endX="373.08" endY="305.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="298.0" startY="360.96" endX="305.0" endY="373.08">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="212.0" startY="384.0" endX="212.0" endY="398.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="126.0" startY="360.96" endX="119.0" endY="373.08">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="63.04" startY="298.0" endX="50.92" endY="305.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="40.0" startY="212.0" endX="26.0" endY="212.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="63.04" startY="126.0" endX="50.92" endY="119.0">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                            <Line startX="126.0" startY="63.04" endX="119.0" endY="50.92">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="5" cap="ROUND"/>
+                            </Line>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+                <ListOption id="quarters">
+                    <Group name="Layer7" x="0" y="0" width="424" height="424">
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="298" y="53" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="363" y="118" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="363" y="298" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="298" y="363" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="118" y="363" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="53" y="298" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="53" y="118" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                            <Ellipse x="118" y="53" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.4]"/>
+                            </Ellipse>
+                        </PartDraw>
+                        <PartText x="195" y="22" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">12</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="371" y="198" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">3</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="195" y="374" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">6</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="19" y="198" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="18" color="[CONFIGURATION.palette.4]" weight="NORMAL">9</Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+                <ListOption id="full">
+                    <Group name="Layer8" x="0" y="0" width="424" height="424">
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Line startX="230.92" startY="31.99" endX="231.44" endY="27.02">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="249.63" startY="34.96" endX="250.67" endY="30.06">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="267.93" startY="39.86" endX="269.48" endY="35.1">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="285.62" startY="46.65" endX="287.65" endY="42.08">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="318.39" startY="65.57" endX="321.33" endY="61.52">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="333.11" startY="77.49" endX="336.46" endY="73.78">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="346.51" startY="90.89" endX="350.22" endY="87.54">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="358.43" startY="105.61" endX="362.48" endY="102.67">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="377.35" startY="138.38" endX="381.92" endY="136.35">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="384.14" startY="156.07" endX="388.9" endY="154.52">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="389.04" startY="174.37" endX="393.94" endY="173.33">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="392.01" startY="193.08" endX="396.98" endY="192.56">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="392.01" startY="230.92" endX="396.98" endY="231.44">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="389.04" startY="249.63" endX="393.94" endY="250.67">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="384.14" startY="267.93" endX="388.9" endY="269.48">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="377.35" startY="285.62" endX="381.92" endY="287.65">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="358.43" startY="318.39" endX="362.48" endY="321.33">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="346.51" startY="333.11" endX="350.22" endY="336.46">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="333.11" startY="346.51" endX="336.46" endY="350.22">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="318.39" startY="358.43" endX="321.33" endY="362.48">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="285.62" startY="377.35" endX="287.65" endY="381.92">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="267.93" startY="384.14" endX="269.48" endY="388.9">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="249.63" startY="389.04" endX="250.67" endY="393.94">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="230.92" startY="392.01" endX="231.44" endY="396.98">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="193.08" startY="392.01" endX="192.56" endY="396.98">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="174.37" startY="389.04" endX="173.33" endY="393.94">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="156.07" startY="384.14" endX="154.52" endY="388.9">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="138.38" startY="377.35" endX="136.35" endY="381.92">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="105.61" startY="358.43" endX="102.67" endY="362.48">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="90.89" startY="346.51" endX="87.54" endY="350.22">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="77.49" startY="333.11" endX="73.78" endY="336.46">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="65.57" startY="318.39" endX="61.52" endY="321.33">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="46.65" startY="285.62" endX="42.08" endY="287.65">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="39.86" startY="267.93" endX="35.1" endY="269.48">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="34.96" startY="249.63" endX="30.06" endY="250.67">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="31.99" startY="230.92" endX="27.02" endY="231.44">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="31.99" startY="193.08" endX="27.02" endY="192.56">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="34.96" startY="174.37" endX="30.06" endY="173.33">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="39.86" startY="156.07" endX="35.1" endY="154.52">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="46.65" startY="138.38" endX="42.08" endY="136.35">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="65.57" startY="105.61" endX="61.52" endY="102.67">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="77.49" startY="90.89" endX="73.78" endY="87.54">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="90.89" startY="77.49" endX="87.54" endY="73.78">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="105.61" startY="65.57" endX="102.67" endY="61.52">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="138.38" startY="46.65" endX="136.35" endY="42.08">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="156.07" startY="39.86" endX="154.52" endY="35.1">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="174.37" startY="34.96" endX="173.33" endY="30.06">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                            <Line startX="193.08" startY="31.99" endX="192.56" endY="27.02">
+                                <Stroke color="[CONFIGURATION.palette.4]" thickness="2" cap="ROUND"/>
+                            </Line>
+                        </PartDraw>
+                        <PartText x="195" y="25" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">12</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="281" y="48" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">1</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="344" y="111" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">2</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="368" y="198" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">3</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="344" y="284" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">4</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="281" y="347" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">5</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="195" y="371" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">6</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="108" y="347" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">7</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="45" y="284" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">8</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="22" y="198" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">9</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="45" y="111" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">10</Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="108" y="48" width="34" height="28" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="16" color="[CONFIGURATION.palette.4]" weight="NORMAL">11</Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+            </ListConfiguration>
+            <ListConfiguration id="typeface">
+                <ListOption id="google_sans">
+                    <Group name="Layer9" x="0" y="0" width="424" height="424">
+                        <PartText x="111" y="80" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="118" color="[CONFIGURATION.palette.4]" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="111" y="198" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="118" color="[CONFIGURATION.palette.4]" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+                <ListOption id="serif">
+                    <Group name="Layer10" x="0" y="0" width="424" height="424">
+                        <PartText x="111" y="80" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="serif" size="110" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                    <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="111" y="198" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="serif" size="110" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                    <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+                <ListOption id="monospace">
+                    <Group name="Layer11" x="0" y="0" width="424" height="424">
+                        <PartText x="111" y="80" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="monospace" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                    <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="111" y="198" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="monospace" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                    <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+                <ListOption id="sans-serif">
+                    <Group name="Layer12" x="0" y="0" width="424" height="424">
+                        <PartText x="111" y="80" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                    <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="111" y="198" width="202" height="146" alpha="142">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.4]" weight="BOLD">
+                                    <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+            </ListConfiguration>
+            <BooleanConfiguration id="date">
+                <BooleanOption id="TRUE">
+                    <Group name="Layer13" x="0" y="0" width="424" height="424">
+                        <PartText x="299" y="184" width="72" height="30" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="19" color="#10251D" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[MONTH_S]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="303" y="208" width="64" height="36" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="27" color="#10251D" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[DAY_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </BooleanOption>
+            </BooleanConfiguration>
+        </Group>
+        <ComplicationSlot slotId="1" displayName="left" isCustomizable="TRUE" supportedTypes="SHORT_TEXT EMPTY" x="52" y="174" width="94" height="76">
+            <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT"/>
+            <BoundingBox x="0" y="0" width="94" height="76"/>
+            <Complication type="EMPTY"/>
+            <Complication type="SHORT_TEXT">
+                <Group name="Layer14" x="0" y="0" width="94" height="76">
+                    <Variant mode="AMBIENT" target="alpha" value="0"/>
+                    <Condition>
+                        <Expressions>
+                            <Expression name="hasTitle">[COMPLICATION.TITLE] != ""</Expression>
+                        </Expressions>
+                        <Compare expression="hasTitle">
+                            <PartText x="0" y="11" width="94" height="28" alpha="255">
+                                <Text align="CENTER" ellipsis="TRUE">
+                                    <Font family="google_sans" size="17" color="#10251D" weight="NORMAL">
+                                        <Template>%s<Parameter expression="[COMPLICATION.TITLE]"/>
+                                        </Template>
+                                    </Font>
+                                </Text>
+                            </PartText>
+                        </Compare>
+                        <Default>
+                            <PartImage x="37" y="15" width="20" height="20" tintColor="#10251D">
+                                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+                            </PartImage>
+                        </Default>
+                    </Condition>
+                    <PartText x="0" y="35" width="94" height="34" alpha="255">
+                        <Text align="CENTER" ellipsis="TRUE">
+                            <Font family="google_sans" size="23" color="#10251D" weight="NORMAL">
+                                <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/>
+                                </Template>
+                            </Font>
+                        </Text>
+                    </PartText>
+                </Group>
+            </Complication>
+        </ComplicationSlot>
+        <Group name="Layer15" x="0" y="0" width="424" height="424">
+            <Variant mode="AMBIENT" target="alpha" value="0"/>
+            <ListConfiguration id="style">
+                <ListOption id="baton">
+                    <Group name="Layer16" x="0" y="0" width="424" height="424">
+                        <AnalogClock x="0" y="0" width="424" height="424">
+                            <HourHand resource="hour" x="201" y="110" width="22" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="#10251D"/>
+                            <MinuteHand resource="minute" x="207" y="46" width="10" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.4]"/>
+                        </AnalogClock>
+                        <BooleanConfiguration id="seconds">
+                            <BooleanOption id="TRUE">
+                                <Group name="Layer17" x="0" y="0" width="424" height="424">
+                                    <AnalogClock x="0" y="0" width="424" height="424">
+                                        <SecondHand resource="second" x="210" y="32" width="4" height="188" pivotX="0.5" pivotY="0.9574468" tintColor="[CONFIGURATION.palette.3]">
+                                            <Variant mode="AMBIENT" target="alpha" value="0"/>
+                                        </SecondHand>
+                                    </AnalogClock>
+                                </Group>
+                            </BooleanOption>
+                        </BooleanConfiguration>
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="205" y="205" width="14" height="14">
+                                <Fill color="#10251D"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+                <ListOption id="fine">
+                    <Group name="Layer18" x="0" y="0" width="424" height="424">
+                        <AnalogClock x="0" y="0" width="424" height="424">
+                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="#10251D"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.4]"/>
+                        </AnalogClock>
+                        <BooleanConfiguration id="seconds">
+                            <BooleanOption id="TRUE">
+                                <Group name="Layer19" x="0" y="0" width="424" height="424">
+                                    <AnalogClock x="0" y="0" width="424" height="424">
+                                        <SecondHand resource="second" x="210" y="32" width="4" height="188" pivotX="0.5" pivotY="0.9574468" tintColor="[CONFIGURATION.palette.3]">
+                                            <Variant mode="AMBIENT" target="alpha" value="0"/>
+                                        </SecondHand>
+                                    </AnalogClock>
+                                </Group>
+                            </BooleanOption>
+                        </BooleanConfiguration>
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="205" y="205" width="14" height="14">
+                                <Fill color="#10251D"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+            </ListConfiguration>
+        </Group>
+        <Group name="Layer20" x="0" y="0" width="424" height="424" alpha="0">
+            <Variant mode="AMBIENT" target="alpha" value="190"/>
+            <ListConfiguration id="ambient">
+                <ListOption id="hybrid">
+                    <Group name="Layer21" x="0" y="0" width="424" height="424">
+                        <ListConfiguration id="typeface">
+                            <ListOption id="google_sans">
+                                <Group name="Layer22" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="serif">
+                                <Group name="Layer23" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="monospace">
+                                <Group name="Layer24" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="sans-serif">
+                                <Group name="Layer25" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                        </ListConfiguration>
+                        <AnalogClock x="0" y="0" width="424" height="424">
+                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                        </AnalogClock>
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="205" y="205" width="14" height="14">
+                                <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+                <ListOption id="digital">
+                    <Group name="Layer26" x="0" y="0" width="424" height="424">
+                        <ListConfiguration id="typeface">
+                            <ListOption id="google_sans">
+                                <Group name="Layer27" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="serif">
+                                <Group name="Layer28" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="monospace">
+                                <Group name="Layer29" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="sans-serif">
+                                <Group name="Layer30" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                        </ListConfiguration>
+                    </Group>
+                </ListOption>
+                <ListOption id="calendar">
+                    <Group name="Layer31" x="0" y="0" width="424" height="424">
+                        <ListConfiguration id="typeface">
+                            <ListOption id="google_sans">
+                                <Group name="Layer32" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="serif">
+                                <Group name="Layer33" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="monospace">
+                                <Group name="Layer34" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="sans-serif">
+                                <Group name="Layer35" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="210">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                        </ListConfiguration>
+                        <PartText x="299" y="184" width="72" height="30" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="19" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[MONTH_S]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="303" y="208" width="64" height="36" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="27" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[DAY_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                    </Group>
+                </ListOption>
+                <ListOption id="analog">
+                    <Group name="Layer36" x="0" y="0" width="424" height="424">
+                        <AnalogClock x="0" y="0" width="424" height="424">
+                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                        </AnalogClock>
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="205" y="205" width="14" height="14">
+                                <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+                <ListOption id="track">
+                    <Group name="Layer37" x="0" y="0" width="424" height="424">
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="208" y="29" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="298" y="53" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="363" y="118" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="387" y="208" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="363" y="298" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="298" y="363" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="208" y="387" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="118" y="363" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="53" y="298" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="29" y="208" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="53" y="118" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                            <Ellipse x="118" y="53" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.2]"/>
+                            </Ellipse>
+                        </PartDraw>
+                        <AnalogClock x="0" y="0" width="424" height="424">
+                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                        </AnalogClock>
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="205" y="205" width="14" height="14">
+                                <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+                <ListOption id="outline">
+                    <Group name="Layer38" x="0" y="0" width="424" height="424">
+                        <PartImage x="0" y="0" width="424" height="424" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="rim"/>
+                        </PartImage>
+                        <AnalogClock x="0" y="0" width="424" height="424">
+                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                        </AnalogClock>
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="205" y="205" width="14" height="14">
+                                <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+                <ListOption id="full">
+                    <Group name="Layer39" x="0" y="0" width="424" height="424">
+                        <ListConfiguration id="typeface">
+                            <ListOption id="google_sans">
+                                <Group name="Layer40" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="google_sans" size="118" color="[CONFIGURATION.palette.1]" weight="NORMAL">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="serif">
+                                <Group name="Layer41" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="serif" size="110" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="monospace">
+                                <Group name="Layer42" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="monospace" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                            <ListOption id="sans-serif">
+                                <Group name="Layer43" x="0" y="0" width="424" height="424">
+                                    <PartText x="111" y="80" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[IS_24_HOUR_MODE] ? [HOUR_0_23_Z] : [HOUR_1_12_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                    <PartText x="111" y="198" width="202" height="146" alpha="115">
+                                        <Text align="CENTER" ellipsis="TRUE">
+                                            <Font family="sans-serif" size="118" color="[CONFIGURATION.palette.1]" weight="BOLD">
+                                                <Template>%s<Parameter expression="[MINUTE_Z]"/>
+                                                </Template>
+                                            </Font>
+                                        </Text>
+                                    </PartText>
+                                </Group>
+                            </ListOption>
+                        </ListConfiguration>
+                        <PartText x="299" y="184" width="72" height="30" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="19" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[MONTH_S]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <PartText x="303" y="208" width="64" height="36" alpha="255">
+                            <Text align="CENTER" ellipsis="TRUE">
+                                <Font family="google_sans" size="27" color="[CONFIGURATION.palette.0]" weight="NORMAL">
+                                    <Template>%s<Parameter expression="[DAY_Z]"/>
+                                    </Template>
+                                </Font>
+                            </Text>
+                        </PartText>
+                        <AnalogClock x="0" y="0" width="424" height="424">
+                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                        </AnalogClock>
+                        <PartDraw x="0" y="0" width="424" height="424">
+                            <Ellipse x="205" y="205" width="14" height="14">
+                                <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                        </PartDraw>
+                    </Group>
+                </ListOption>
+            </ListConfiguration>
+        </Group>
+    </Scene>
+</WatchFace>
