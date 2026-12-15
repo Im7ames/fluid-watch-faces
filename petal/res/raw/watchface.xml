@@ -693,14 +693,14 @@
                 <ListOption id="baton">
                     <Group name="Layer16" x="0" y="0" width="424" height="424">
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="201" y="110" width="22" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="#10251D"/>
-                            <MinuteHand resource="minute" x="207" y="46" width="10" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.4]"/>
+                            <HourHand resource="hour" x="201" y="110" width="22" height="113" pivotX="0.5" pivotY="0.9026549" tintColor="#10251D"/>
+                            <MinuteHand resource="minute" x="207" y="46" width="10" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.4]"/>
                         </AnalogClock>
                         <BooleanConfiguration id="seconds">
                             <BooleanOption id="TRUE">
                                 <Group name="Layer17" x="0" y="0" width="424" height="424">
                                     <AnalogClock x="0" y="0" width="424" height="424">
-                                        <SecondHand resource="second" x="210" y="32" width="4" height="188" pivotX="0.5" pivotY="0.9574468" tintColor="[CONFIGURATION.palette.3]">
+                                        <SecondHand resource="second" x="210" y="32" width="4" height="182" pivotX="0.5" pivotY="0.989011" tintColor="[CONFIGURATION.palette.3]">
                                             <Variant mode="AMBIENT" target="alpha" value="0"/>
                                         </SecondHand>
                                     </AnalogClock>
@@ -708,8 +708,11 @@
                             </BooleanOption>
                         </BooleanConfiguration>
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="205" y="205" width="14" height="14">
+                            <Ellipse x="200" y="200" width="24" height="24">
                                 <Fill color="#10251D"/>
+                            </Ellipse>
+                            <Ellipse x="208" y="208" width="8" height="8">
+                                <Fill color="[CONFIGURATION.palette.0]"/>
                             </Ellipse>
                         </PartDraw>
                     </Group>
@@ -717,14 +720,14 @@
                 <ListOption id="fine">
                     <Group name="Layer18" x="0" y="0" width="424" height="424">
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="#10251D"/>
-                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.4]"/>
+                            <HourHand resource="hour" x="206" y="110" width="12" height="108" pivotX="0.5" pivotY="0.9444444" tintColor="#10251D"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.4]"/>
                         </AnalogClock>
                         <BooleanConfiguration id="seconds">
                             <BooleanOption id="TRUE">
                                 <Group name="Layer19" x="0" y="0" width="424" height="424">
                                     <AnalogClock x="0" y="0" width="424" height="424">
-                                        <SecondHand resource="second" x="210" y="32" width="4" height="188" pivotX="0.5" pivotY="0.9574468" tintColor="[CONFIGURATION.palette.3]">
+                                        <SecondHand resource="second" x="210" y="32" width="4" height="182" pivotX="0.5" pivotY="0.989011" tintColor="[CONFIGURATION.palette.3]">
                                             <Variant mode="AMBIENT" target="alpha" value="0"/>
                                         </SecondHand>
                                     </AnalogClock>
@@ -732,8 +735,11 @@
                             </BooleanOption>
                         </BooleanConfiguration>
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="205" y="205" width="14" height="14">
+                            <Ellipse x="204" y="204" width="16" height="16">
                                 <Fill color="#10251D"/>
+                            </Ellipse>
+                            <Ellipse x="209" y="209" width="6" height="6">
+                                <Fill color="[CONFIGURATION.palette.0]"/>
                             </Ellipse>
                         </PartDraw>
                     </Group>
@@ -828,12 +834,15 @@
                             </ListOption>
                         </ListConfiguration>
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
-                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                            <HourHand resource="hour" x="206" y="110" width="12" height="108" pivotX="0.5" pivotY="0.9444444" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.3]"/>
                         </AnalogClock>
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="205" y="205" width="14" height="14">
+                            <Ellipse x="204" y="204" width="16" height="16">
                                 <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                            <Ellipse x="209" y="209" width="6" height="6">
+                                <Fill color="#000000"/>
                             </Ellipse>
                         </PartDraw>
                     </Group>
@@ -1029,12 +1038,15 @@
                 <ListOption id="analog">
                     <Group name="Layer36" x="0" y="0" width="424" height="424">
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
-                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                            <HourHand resource="hour" x="206" y="110" width="12" height="108" pivotX="0.5" pivotY="0.9444444" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.3]"/>
                         </AnalogClock>
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="205" y="205" width="14" height="14">
+                            <Ellipse x="204" y="204" width="16" height="16">
                                 <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                            <Ellipse x="209" y="209" width="6" height="6">
+                                <Fill color="#000000"/>
                             </Ellipse>
                         </PartDraw>
                     </Group>
@@ -1080,12 +1092,15 @@
                             </Ellipse>
                         </PartDraw>
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
-                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                            <HourHand resource="hour" x="206" y="110" width="12" height="108" pivotX="0.5" pivotY="0.9444444" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.3]"/>
                         </AnalogClock>
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="205" y="205" width="14" height="14">
+                            <Ellipse x="204" y="204" width="16" height="16">
                                 <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                            <Ellipse x="209" y="209" width="6" height="6">
+                                <Fill color="#000000"/>
                             </Ellipse>
                         </PartDraw>
                     </Group>
@@ -1096,12 +1111,15 @@
                             <Image resource="rim"/>
                         </PartImage>
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
-                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                            <HourHand resource="hour" x="206" y="110" width="12" height="108" pivotX="0.5" pivotY="0.9444444" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.3]"/>
                         </AnalogClock>
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="205" y="205" width="14" height="14">
+                            <Ellipse x="204" y="204" width="16" height="16">
                                 <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                            <Ellipse x="209" y="209" width="6" height="6">
+                                <Fill color="#000000"/>
                             </Ellipse>
                         </PartDraw>
                     </Group>
@@ -1207,12 +1225,15 @@
                             </Text>
                         </PartText>
                         <AnalogClock x="0" y="0" width="424" height="424">
-                            <HourHand resource="hour" x="206" y="110" width="12" height="115" pivotX="0.5" pivotY="0.8869565" tintColor="[CONFIGURATION.palette.0]"/>
-                            <MinuteHand resource="minute" x="209" y="46" width="6" height="175" pivotX="0.5" pivotY="0.9485714" tintColor="[CONFIGURATION.palette.3]"/>
+                            <HourHand resource="hour" x="206" y="110" width="12" height="108" pivotX="0.5" pivotY="0.9444444" tintColor="[CONFIGURATION.palette.0]"/>
+                            <MinuteHand resource="minute" x="209" y="46" width="6" height="171" pivotX="0.5" pivotY="0.9707602" tintColor="[CONFIGURATION.palette.3]"/>
                         </AnalogClock>
                         <PartDraw x="0" y="0" width="424" height="424">
-                            <Ellipse x="205" y="205" width="14" height="14">
+                            <Ellipse x="204" y="204" width="16" height="16">
                                 <Fill color="[CONFIGURATION.palette.0]"/>
+                            </Ellipse>
+                            <Ellipse x="209" y="209" width="6" height="6">
+                                <Fill color="#000000"/>
                             </Ellipse>
                         </PartDraw>
                     </Group>
