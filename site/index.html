@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Petal — Fluid Faces</title>
+<meta name="description" content="Try Petal in 66 colours. A free hybrid watch face for Wear OS 5 and newer, with a pure black dial and seven always-on layouts.">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="colours.js"></script>
+<script defer src="preview.js"></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="./"><img width="35" height="35" src="mark.svg" alt="">Fluid Faces</a>
+ <nav aria-label="Main">
+  <button data-open="install">How to install</button>
+  <a class="history" href="https://github.com/Im7ames/fluid-watch-faces/tree/main/petal/releases">Releases</a>
+  <a class="git" href="https://github.com/Im7ames/fluid-watch-faces" aria-label="Fluid Faces on GitHub">GitHub <svg viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+ </nav>
+</header>
+<main>
+ <section class="intro">
+  <div class="eyebrow"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="7"/><path d="M8 6 9 2h6l1 4M8 18l1 4h6l1-4M12 9v3l2 1"/></svg>Wear OS 5+</div>
+  <h1>Petal</h1>
+  <p>A hybrid watch face with a scalloped dial, stacked time and 66 colour palettes.</p>
+ </section>
+ <section class="stage" aria-label="Interactive watch preview">
+  <div class="art">
+   <svg class="flower" viewBox="-1 -1 2 2" aria-hidden="true"><path id="bloom"/></svg>
+   <div class="watch">
+    <div class="crown"></div>
+    <svg class="face" viewBox="-212 -212 424 424" role="img" aria-label="Sample Petal watch face at 02:30">
+     <path id="rim" fill="none" stroke="var(--rim)" stroke-width="2"/>
+     <g id="dots" fill="var(--accent)"></g>
+     <g class="digits" fill="var(--accent)" opacity=".59"><text y="-33">02</text><text y="131">30</text></g>
+     <g class="readout" fill="var(--light)"><text x="-128" y="-8" font-size="18">Steps</text><text x="-128" y="23" font-size="24">6,842</text><text x="130" y="-8" font-size="21">Dec</text><text x="130" y="24" font-size="29">15</text></g>
+     <g stroke-linecap="round">
+      <path id="minute" d="M0 0V175" stroke="var(--accent)" stroke-width="10"/>
+      <path id="hour" d="M0 0V-99" stroke="var(--light)" stroke-width="22" transform="rotate(75)"/>
+      <path id="second" d="M0 0V-180" stroke="var(--seconds)" stroke-width="4" transform="rotate(300)"/>
+     </g>
+     <circle r="12" fill="var(--light)"/><circle r="4"/>
+    </svg>
+   </div>
+  </div>
+  <div class="modes" role="group" aria-label="Display mode">
+   <button aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>Active</button>
+   <button aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg>Always-on</button>
+  </div>
+ </section>
+ <section class="options" aria-label="Try a colour">
+  <div class="legend">Colour <span id="selected" aria-live="polite"></span></div>
+  <div id="quick"><button data-open="palette" class="more" aria-label="See all 66 colours" title="All 66 colours"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+  <div class="actions">
+   <a class="download" href="https://github.com/Im7ames/fluid-watch-faces/raw/main/petal/releases/Petal-1.4.apk"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download APK</a>
+   <span>Free · v1.4</span>
+  </div>
+ </section>
+</main>
+<dialog id="palette" aria-labelledby="paletteTitle">
+ <form method="dialog"><h2 id="paletteTitle">All colours</h2><button aria-label="Close">×</button></form>
+ <div id="choices"></div>
+</dialog>
+<dialog id="install" aria-labelledby="guide">
+ <form method="dialog"><h2 id="guide">Install Petal</h2><button aria-label="Close">×</button></form>
+ <ol>
+  <li>Download Petal 1.4 to your computer. You’ll need a watch running Wear OS 5 or newer.</li>
+  <li>Connect the watch to your computer using <a href="https://developer.android.com/training/wearables/get-started/debugging">Android’s wireless debugging guide</a>.</li>
+  <li>Open a terminal in the download folder and run <code>adb install -r Petal-1.4.apk</code></li>
+  <li>Touch and hold your watch face, select Petal and tap Edit. Under Colour, choose <strong id="chosen"></strong> to match this preview.</li>
+ </ol>
+ <p>The preview uses sample readings. Choose your own complication and always-on layout on the watch.</p>
+</dialog>
+</body>
+</html>
