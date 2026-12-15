@@ -8,16 +8,11 @@ import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 import java.io.ByteArrayOutputStream;
 import javax.net.ssl.HttpsURLConnection;
-import java.util.concurrent.Executors;
-import java.util.concurrent.ExecutorService;
 
 final class Weather {
-    private static final ExecutorService IO = Executors.newSingleThreadExecutor();
     private static final long FRESH = 30 * 60_000L;
     private static final long EXPIRE = 6 * 60 * 60_000L;
     private static boolean running;
-    private static String lastAttemptCity = "";
-    private static long lastAttempt;
 
     static void refresh(Context source, Runnable updated) {
         Context context = source.getApplicationContext();
@@ -26,13 +21,15 @@ final class Weather {
         if (city.isEmpty() || !p.getBoolean("weather", true)) return;
         synchronized (Weather.class) {
             long now = System.currentTimeMillis();
-            if (running || (city.equals(p.getString("cachedCity", "")) && now - p.getLong("weatherAt", 0) < FRESH)
-                    || (city.equals(lastAttemptCity) && now - lastAttempt < 3 * 60_000L)) return;
+            long age = now - p.getLong("weatherAt", 0);
+            long sinceError = now - p.getLong("errorAt", 0);
+            if (running || (city.equals(p.getString("cachedCity", "")) && age >= 0 && age < FRESH)
+                    || (city.equals(p.getString("errorCity", "")) && sinceError >= 0
+                    && sinceError < 15 * 60_000L)) return;
             running = true;
-            lastAttemptCity = city;
-            lastAttempt = now;
         }
-        IO.execute(() -> {
+        // At most one request at a time. Release the thread between refreshes.
+        new Thread(() -> {
             String status = "Weather unavailable";
             try {
                 double lat, lon;
@@ -58,12 +55,13 @@ final class Weather {
                         .putFloat("temp", (float)current.getDouble("temperature_2m")).putInt("code", current.getInt("weather_code"))
                         .putLong("weatherAt", System.currentTimeMillis()).remove("errorCity").apply();
             } catch (Exception e) {
-                if (city.equals(p.getString("city", ""))) p.edit().putString("errorCity", city).putString("weatherError", status).apply();
+                if (city.equals(p.getString("city", ""))) p.edit().putString("errorCity", city)
+                        .putLong("errorAt", System.currentTimeMillis()).putString("weatherError", status).apply();
             } finally {
                 synchronized (Weather.class) { running = false; }
-                updated.run();
+                if (p.getBoolean("weather", true)) updated.run();
             }
-        });
+        }, "GlanceWeather").start();
     }
 
     static String value(SharedPreferences p) {

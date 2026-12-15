@@ -31,6 +31,8 @@ public final class SettingsActivity extends Activity {
         choices("Accent", "accent", "Lilac", "Sky", "Mint", "Peach");
         choices("Text size", "size", "Standard", "Small", "Large");
         toggle("Time", "time");
+        toggle("Live clock", "liveClock");
+        label("Turn off if your watch only shows the logo.", 12);
         toggle("Date", "date");
         toggle("Battery", "battery");
         toggle("Weather", "weather");

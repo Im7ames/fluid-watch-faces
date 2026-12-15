@@ -10,6 +10,7 @@ import androidx.wear.protolayout.ResourceBuilders.Resources;
 import androidx.wear.protolayout.TimelineBuilders.Timeline;
 import androidx.wear.protolayout.TimelineBuilders.TimelineEntry;
 import androidx.wear.protolayout.TypeBuilders.StringProp;
+import androidx.wear.protolayout.TypeBuilders.StringLayoutConstraint;
 import androidx.wear.protolayout.expression.DynamicBuilders.DynamicInstant;
 import androidx.wear.protolayout.expression.util.DynamicDateFormat;
 import androidx.wear.tiles.RequestBuilders.*;
@@ -24,32 +25,65 @@ import static androidx.wear.protolayout.DimensionBuilders.*;
 import static androidx.wear.protolayout.LayoutElementBuilders.*;
 
 public final class GlanceTile extends TileService {
-    private static final String VERSION = "glance-1";
+    private static final String VERSION = "glance-2";
+    private static final float[] SCALES = {1f, .87f, 1.11f};
     private static final int INK = 0xfff1eaf6;
 
     @Override protected ListenableFuture<Tile> onTileRequest(TileRequest request) {
-        Weather.refresh(this, () -> getUpdater(this).requestUpdate(GlanceTile.class));
-        Layout layout = new Layout.Builder().setRoot(render(request.getDeviceConfiguration())).build();
+        var app = getApplicationContext();
+        SharedPreferences p = Glance.prefs(app);
+        DeviceParameters device = request.getDeviceConfiguration();
+        var version = device == null ? null : device.getRendererSchemaVersion();
+        boolean dynamic = version != null && (version.getMajor() > 1
+                || (version.getMajor() == 1 && version.getMinor() >= 300));
+        Text clock = null;
+        ZonedDateTime now = ZonedDateTime.now();
+        if (p.getBoolean("time", true)) {
+            String pattern = Glance.clockPattern(this);
+            String current = now.format(DateTimeFormatter.ofPattern(pattern, Locale.getDefault()));
+            float size = (p.getInt("layout", 0) == 0 ? 30 : 24) * SCALES[p.getInt("size", 0)];
+            int color = Glance.ACCENTS[p.getInt("accent", 0)];
+            if (dynamic && p.getBoolean("liveClock", true)) {
+                try {
+                    StringProp live = new StringProp.Builder(current).setDynamicValue(
+                            new DynamicDateFormat(pattern, now.getZone()).format(
+                                    DynamicInstant.platformTimeWithSecondsPrecision())).build();
+                    clock = styled(live, size, color, true)
+                            .setLayoutConstraintsForDynamicText(new StringLayoutConstraint.Builder(
+                                    pattern.contains("a") ? "12:58 PM" : "23:58").build()).build();
+                } catch (IllegalArgumentException | IllegalStateException unsupported) {
+                    android.util.Log.w("GlanceTile", "Using static clock", unsupported);
+                }
+            }
+            if (clock == null) {
+                dynamic = false;
+                clock = text(new StringProp.Builder(current).build(), size, color, true);
+            }
+        }
+        Layout layout = new Layout.Builder().setRoot(render(device, p, now, clock)).build();
         Timeline timeline = new Timeline.Builder().addTimelineEntry(
                 new TimelineEntry.Builder().setLayout(layout).build()).build();
-        return completed(new Tile.Builder().setResourcesVersion(VERSION).setTileTimeline(timeline)
-                .setFreshnessIntervalMillis(60_000).build());
+        Tile.Builder tile = new Tile.Builder().setResourcesVersion(VERSION).setTileTimeline(timeline);
+        boolean weather = p.getBoolean("weather", true) && !p.getString("city", "").trim().isEmpty();
+        if (clock != null && !dynamic) tile.setFreshnessIntervalMillis(60_000L);
+        else if (p.getBoolean("battery", true)) tile.setFreshnessIntervalMillis(15 * 60_000L);
+        else if (weather || p.getBoolean("date", true) || clock != null)
+            tile.setFreshnessIntervalMillis(30 * 60_000L);
+        if (weather) Weather.refresh(app, () -> getUpdater(app).requestUpdate(GlanceTile.class));
+        return completed(tile.build());
     }
 
     @Override protected ListenableFuture<Resources> onTileResourcesRequest(ResourcesRequest request) {
         return completed(new Resources.Builder().setVersion(VERSION).build());
     }
 
-    private LayoutElement render(DeviceParameters device) {
-        SharedPreferences p = Glance.prefs(this);
-        ZonedDateTime now = ZonedDateTime.now();
+    private LayoutElement render(DeviceParameters device, SharedPreferences p, ZonedDateTime now, Text clock) {
         int accent = Glance.ACCENTS[p.getInt("accent", 0)];
-        float scale = new float[]{1f, .87f, 1.11f}[p.getInt("size", 0)];
+        float scale = SCALES[p.getInt("size", 0)];
         float width = device == null || device.getScreenWidthDp() < 100
                 ? 162 : Math.min(device.getScreenWidthDp() - 30, 176);
         int layout = p.getInt("layout", 0);
         Column.Builder stack = new Column.Builder().setWidth(dp(width)).setHorizontalAlignment(HORIZONTAL_ALIGN_CENTER);
-        boolean showTime = p.getBoolean("time", true);
         boolean showDate = p.getBoolean("date", true);
         boolean showBattery = p.getBoolean("battery", true);
         boolean showWeather = p.getBoolean("weather", true);
@@ -58,16 +92,7 @@ public final class GlanceTile extends TileService {
             stack.addContent(pill(Weather.value(p), width, 34, 16 * scale, accent, 0xff332742));
             gap(stack, 5);
         }
-        if (showTime) {
-            String pattern = Glance.clockPattern(this);
-            StringProp.Builder current = new StringProp.Builder(now.format(DateTimeFormatter.ofPattern(pattern, Locale.getDefault())));
-            if (device != null && device.getRendererSchemaVersion() != null) {
-                var version = device.getRendererSchemaVersion();
-                if (version.getMajor() > 1 || version.getMinor() >= 300) current.setDynamicValue(
-                        new DynamicDateFormat(pattern, now.getZone()).format(DynamicInstant.platformTimeWithSecondsPrecision()));
-            }
-            stack.addContent(text(current.build(), (layout == 0 ? 30 : 24) * scale, accent, true));
-        }
+        if (clock != null) stack.addContent(clock);
         if (showDate) stack.addContent(text(new StringProp.Builder(Glance.date(this, now)).build(), 12 * scale, INK, false));
         if (showBattery || (showWeather && layout != 1)) gap(stack, 5);
         if (showBattery && showWeather && layout == 2) {
@@ -109,10 +134,14 @@ public final class GlanceTile extends TileService {
     }
 
     private static Text text(StringProp value, float size, int color, boolean bold) {
+        return styled(value, size, color, bold).build();
+    }
+
+    private static Text.Builder styled(StringProp value, float size, int color, boolean bold) {
         return new Text.Builder().setText(value).setMaxLines(1)
                 .setOverflow(TEXT_OVERFLOW_ELLIPSIZE_END)
                 .setFontStyle(new FontStyle.Builder().setSize(sp(size)).setColor(argb(color))
-                        .setWeight(bold ? FONT_WEIGHT_BOLD : FONT_WEIGHT_NORMAL).build()).build();
+                        .setWeight(bold ? FONT_WEIGHT_BOLD : FONT_WEIGHT_NORMAL).build());
     }
 
     private static Background background(int color, float radius) {
@@ -126,4 +155,3 @@ public final class GlanceTile extends TileService {
         return future;
     }
 }
-

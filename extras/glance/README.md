@@ -4,8 +4,12 @@ A standalone Wear OS tile for time, date, watch battery, and current weather.
 
 ## Install
 
+Download [Fluid Glance 1.1](Fluid-Glance-1.1.apk). This build uses a different
+development signing key from [1.0](Fluid-Glance.apk). If upgrading, note your
+city and display settings first, then uninstall 1.0. This clears its settings.
+
 Use Android Platform Tools to connect to your watch through wireless debugging,
-then run `adb install -r Fluid-Glance.apk`. Swipe to the tile carousel on the watch,
+then run `adb install Fluid-Glance-1.1.apk`. Swipe to the tile carousel on the watch,
 press and hold a tile, tap Add tile, and choose Fluid Glance. Tap Customize on the
 tile or open Fluid Glance from the watch's app list.
 
@@ -23,9 +27,14 @@ new readings. A star marks weather older than two hours.
 
 Weather data by [Open-Meteo](https://open-meteo.com/).
 
-On renderers that support dynamic time, the clock updates in the tile. Older
-renderers show the time at the last system refresh. Date and battery are also
-updated when the tile is refreshed, at the system's discretion.
+If the tile only shows the logo, open Fluid Glance from the app list and switch
+off Live clock. This uses the time at the last system refresh and requests
+minute updates, as on older renderers. Wear OS decides when to refresh.
+
+With a live clock the system draws the time directly. Glance requests updates
+every 15 minutes with battery enabled or every 30 minutes for time, weather
+or date alone. Successful weather readings are cached for 30 minutes. After a
+failure Glance waits at least 15 minutes before retrying the same city.
 
 ## Build
 
@@ -33,3 +42,7 @@ Use JDK 17, Android SDK platform 36, build-tools 35.0.0, and Gradle 8.13.
 Run `gradle :app:assembleDebug` from this directory. The APK is generated at
 `app/build/outputs/apk/debug/app-debug.apk`.
 
+
+Run `gradle :app:testDebugUnitTest` to test tile requests with Robolectric.
+For a smaller package run `gradle :app:assembleRelease` and sign the unsigned
+release APK with your own key.
