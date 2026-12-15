@@ -1,4 +1,4 @@
-# Fluid Faces
+# <img src="site/mark.svg" width="40" height="40" align="absmiddle" alt=""> Fluid Faces
 
 Wear OS watch faces and extras [by James D](https://jamesd.uk).
 
