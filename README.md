@@ -1,4 +1,7 @@
-# <img src="site/mark.svg" width="40" height="40" align="absmiddle" alt=""> Fluid Faces
+<div align="center">
+  <img src="site/mark.svg" width="150px" height="150px" align="absmiddle" alt="">
+  <h1>Fluid Faces</h1><br />
+</div>
 
 Wear OS watch faces and extras [by James D](https://jamesd.uk).
 
