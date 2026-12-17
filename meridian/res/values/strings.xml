@@ -88,4 +88,8 @@
     <string name="rim_circle">Circle</string>
     <string name="rim_petal">Scalloped</string>
     <string name="rim_off">None</string>
+    <string name="tone_lime">Lime</string>
+    <string name="tone_pear">Pear</string>
+    <string name="tone_aqua">Aqua</string>
+    <string name="small_screen">Small screen</string>
 </resources>

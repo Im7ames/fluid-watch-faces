@@ -18,7 +18,8 @@ for (let i=0; i<12; i++) {
 }
 const orbitColours = {
   Violet:'#B8A4FF', Lavender:'#C9B9FF', Sky:'#95CAFF', Mint:'#9BD8BE',
-  Peach:'#FFB69F', Rose:'#F6B2CF', Lemon:'#EBD77F', Monochrome:'#E5E2E9'
+  Peach:'#FFB69F', Rose:'#F6B2CF', Lemon:'#EBD77F', Monochrome:'#E5E2E9',
+  Lime:'#BAF655', Pear:'#DBE966', Aqua:'#66F4ED'
 };
 const orbitPalettes=Object.fromEntries(Object.entries(orbitColours).map(([key,c])=>[key,[c,c,'#82769d',c,c]]));
 const featuredByFace = {
@@ -77,6 +78,16 @@ function setup(product){
     quick.querySelectorAll('[data-name]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.name===key));
   }
   choose(featured[0]);
+  const applyFit=()=>{
+    const inputs=get('.fit-settings').querySelectorAll('input');
+    inputs.forEach(b=>get('.watch').classList.toggle(b.dataset.setting,b.checked));
+    get('[data-setting=borderless]').disabled=!!get('[data-setting=expanded]')?.checked;
+    if(product.id==='orbit'){
+      get('.orbit-core').setAttribute('transform',get('[data-setting=expanded]').checked?'scale(1.18)':'scale(1)');
+    }
+  };
+  get('.fit-settings').onchange=applyFit;
+  applyFit();
   const modes=product.querySelectorAll('.modes button');
   modes.forEach((b,i)=>b.onclick=()=>{
     modes.forEach(option=>option.setAttribute('aria-pressed',option===b));

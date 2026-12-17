@@ -110,4 +110,9 @@
     <string name="seconds">Seconds hand</string>
     <string name="date">Day and month</string>
     <string name="left">Left readout</string>
+    <string name="tone_lime">Lime</string>
+    <string name="tone_pear">Pear</string>
+    <string name="tone_aqua">Aqua</string>
+    <string name="small_screen">Small screen</string>
+    <string name="dial_off">None</string>
 </resources>

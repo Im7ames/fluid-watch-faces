@@ -7,11 +7,11 @@ Wear OS watch faces and extras [by James D](https://jamesd.uk).
 
 | Name | Description | Path | APK |
 | --- | --- | --- | --- |
-| Petal | Scalloped OLED dial with stacked time and seven always-on layouts | [petal](petal) | [Petal 1.4](petal/releases/Petal-1.4.apk) |
-| Orbit | Upright minute numbers, orbiting seconds and a separate analogue dial | [orbit](orbit) | [Orbit 2.0](orbit/Orbit-2.0.apk) |
-| Meridian | Circular rim, three complications and 66 colour palettes | [meridian](meridian) | [Meridian 2.0](meridian/Meridian-2.0.apk) |
+| Petal | Scalloped OLED dial with stacked time and seven always-on layouts | [petal](petal) | [Petal 1.5](petal/releases/Petal-1.5.apk) |
+| Orbit | Upright minute numbers, orbiting seconds and a separate analogue dial | [orbit](orbit) | [Orbit 2.1](orbit/Orbit-2.1.apk) |
+| Meridian | Circular rim, three complications and 69 colour palettes | [meridian](meridian) | [Meridian 2.1](meridian/Meridian-2.1.apk) |
 
-Moving to Orbit or Meridian 2.0 from 1.x requires uninstalling the earlier face because its signing key differs. Save your settings first.
+Moving to Orbit or Meridian 2.x from 1.x requires uninstalling the earlier face because its signing key differs. Save your settings first.
 
 ## [Extras](extras)
 

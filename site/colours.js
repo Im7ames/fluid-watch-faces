@@ -460,5 +460,26 @@ const palettes = {
   "#006BE9",
   "#23CAFF",
   "#95ADD1"
+ ],
+ "Lime": [
+  "#F1FFD6",
+  "#BAF655",
+  "#84A938",
+  "#F5FF93",
+  "#BAF655"
+ ],
+ "Pear": [
+  "#FCFFD8",
+  "#DBE966",
+  "#919F45",
+  "#FFBF83",
+  "#DBE966"
+ ],
+ "Aqua": [
+  "#D6FFFC",
+  "#66F4ED",
+  "#40A7AE",
+  "#86BFFF",
+  "#66F4ED"
  ]
 };
