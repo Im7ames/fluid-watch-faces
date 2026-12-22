@@ -7,14 +7,14 @@
 <meta name="description" content="Explore Petal, Orbit and Meridian. Free watch faces, a tile and a game for Wear OS by James D.">
 <link rel="icon" href="mark.svg">
 <link rel="preload" href="sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=nav2">
+<link rel="stylesheet" href="style.css?v=nav3">
 <style>
 .menu-toggle{display:none}
 @media(max-width:1024px){
   header{position:relative;z-index:3;height:76px;padding:0;flex-direction:row;gap:12px}
-  .menu-toggle{display:grid;place-items:center;width:44px;height:44px;border:1px solid #cecec6;border-radius:50%;flex-shrink:0}
+  .menu-toggle{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:0;background:transparent;flex-shrink:0}
   header .menu-toggle svg{fill:currentColor;stroke:none;width:20px;height:22px}
-  .menu-toggle:hover,.menu-toggle[aria-expanded=true]{background:#ebeae4}
+  .menu-toggle:hover,.menu-toggle[aria-expanded=true]{background:transparent}
   #primary-nav{display:none;position:absolute;top:calc(100% + 8px);right:0;width:min(100%,320px);max-height:calc(100dvh - 100px);overflow:auto;flex-direction:column;align-items:stretch;gap:0;padding:8px;background:#faf9f4;border:1px solid #deded6;border-radius:22px;box-shadow:0 12px 30px #1c1d181a;font-size:16px}
   .menu-toggle[aria-expanded=true] + #primary-nav{display:flex}
   #primary-nav a{display:flex;align-items:center;min-height:46px;padding:10px 16px;border:0;border-radius:14px;gap:10px}
